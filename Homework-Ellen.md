@@ -5,7 +5,7 @@ Welcome to ICM Section 7's Wiki Page!
 - [Guidelines](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-guidelines)
 - [Submitting Homework Assignments](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-submitting-homework-assignments)
 - [Support](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-support)
-- [Week 8 Pixels]()
+- [Week 8 Pixels](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-8-pixels)
 
 
 ## ☆ Contacting Ellen
