@@ -40,13 +40,16 @@ If you find yourself struggling, there are many forms of support at ITP:
 # Class Notes and Assignments
 ## Week 8. Pixels I. 
 * RESOURCES FROM CLASS:
-   - [Pixels Part 1](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md)   - 
+   - [Miro Board](https://miro.com/app/board/o9J_kh2QEYs=/) 
+   - [Pixels Part 1](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md)   
+   - [code from tutorials](https://editor.p5js.org/jht1493/collections/XKr_AXpaT) 
    - [field of red with point()s](https://editor.p5js.org/icm4.0/sketches/BtLHTr3OO)
    - [createImage()](https://editor.p5js.org/icm4.0/sketches/se0pFcqro)
    - [loadPixels() and pixels[]](https://editor.p5js.org/icm4.0/sketches/mOtPM_Vst)
    - [brightener](https://editor.p5js.org/icm4.0/sketches/Gkj2GT6Ri)
    - [pixelated mirror](https://editor.p5js.org/icm4.0/sketches/TI4Qf6W5W)
    - [b&w pixelated mirror](https://editor.p5js.org/icm4.0/sketches/rYmGGORct)
+
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1p1w98FV76y89UorG4HmuQCCy-dtm0lvLZASU-0eXQWQ/edit).
