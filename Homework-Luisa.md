@@ -38,7 +38,7 @@ If you find yourself struggling, there are many forms of support at ITP:
 - [Need help asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
 # Class Notes and Assignments
-## Week 8
+## Week 8. Pixels I. 
 * RESOURCES FROM CLASS:
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md)   - 
    - [field of red with point()s](https://editor.p5js.org/icm4.0/sketches/BtLHTr3OO)
@@ -50,9 +50,10 @@ If you find yourself struggling, there are many forms of support at ITP:
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1p1w98FV76y89UorG4HmuQCCy-dtm0lvLZASU-0eXQWQ/edit).
-   - Work in pairs. Due in 2 weeks. Create and/or manipulate an image or video at the pixel level. 
-   - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
-   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
+   - Due in 2 weeks: Create and/or manipulate an image or video at the pixel level. 
+       - Work in pairs. If you already have a partner, mark yourself green [here](https://docs.google.com/spreadsheets/d/1imKmB00fRpqUwdX4-rpTV-ExnBfyHQSyWjm42nssDwQ/edit#gid=0) by Oct at 5:30pm. In the evening, I will assign all unpaired people to random partners. 
+       - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+       - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
 
 * READ AND WATCH:
    * [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (Don't worry about Rune.js example code.) | [Accompanying code examples written in p5.js](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
