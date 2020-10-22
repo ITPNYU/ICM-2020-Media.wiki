@@ -1,0 +1,61 @@
+## Contents
+- [Homework Guidelines](#homework-assignments)
+- [Getting Support](#support)
+- Class Outlines and Assignments
+  - [Week 8. Pixels](#Week-8-Pixels-I)
+
+## Guidelines
+
+A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
+
+0. Practice by completing the weekly worksheet.
+1. Do the assignment.
+2. Contribute a question.
+3. Post blog documentation: Ideally something visual, some written thoughts, and code. If you are struggling with your sketch and can't get things to work, put your energy into writing about what didn't work and what you did to try to solve it.
+
+## How to Submit
+
+Assignments are due the **day before** class each week. Tentative work is preferred over work that is turned in late. 
+
+#### Weekly Worksheet
+
+There are worksheets (linked below) to practice the concepts introduced in this course. You are expected to add links to your p5 sketches directly in these documents. Log in to your NYU account to access them.
+
+#### Weekly Blog Post
+
+To submit all other assignments (i.e. your blog posts or other documentation), use [this homework form](https://docs.google.com/forms/d/e/1FAIpQLSfAi0AsvP9uThlifLJ0a5lBd2IhLbi_l8HQVZl1uPmkY4cDAA/viewform?usp=sf_link).
+
+Here is the spreadsheet with [everyone's responses](https://docs.google.com/spreadsheets/d/12rUbWnYGPtn-gRwx-u0wOmIDR_aboqfweA_t4uA2ZZY/edit#gid=1848555936).
+
+## Support
+
+If you find yourself struggling, there are many forms of support at ITP:
+
+- Look out for the residents' [office hours](https://itp.nyu.edu/help/in-person-help/office-hours/) and help sessions.
+- Visit [The Coding Lab](https://itp.nyu.edu/help/in-person-help/coding-lab/), a walk-up (and virtual) help desk for NYU students to get help with their code from ITP student mentors.
+- Post a question in the [ITP Discourse](https://discourse.itp.io/) in the **icm category, tagged with our section icm002**. Think of Discourse as an asynchronous Q&A forum for peer support for solving technical issues and trouble-shooting, as well as for archiving discussions long-term. As more questions accumulate over time, it will become a useful technical support resource for everyone. Feel free to answer other students' questions, too! 
+- Post a question in the **ITP/IMA Discord HELP-ITP #icm channel**. Think of Discord as chat. It’s a platform designed for synchronous connections and community messaging. If you need a question answered in real-time, consider posting here to chat with another student or resident who is currently online.
+- [Need help asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+# Class Notes and Assignments
+## Week 8
+* RESOURCES FROM CLASS:
+   - [Pixels Part 1](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md)   - 
+   - [field of red with point()s](https://editor.p5js.org/icm4.0/sketches/BtLHTr3OO)
+   - [createImage()](https://editor.p5js.org/icm4.0/sketches/se0pFcqro)
+   - [loadPixels() and pixels[]](https://editor.p5js.org/icm4.0/sketches/mOtPM_Vst)
+   - [brightener](https://editor.p5js.org/icm4.0/sketches/Gkj2GT6Ri)
+   - [pixelated mirror](https://editor.p5js.org/icm4.0/sketches/TI4Qf6W5W)
+   - [b&w pixelated mirror](https://editor.p5js.org/icm4.0/sketches/rYmGGORct)
+
+* DO:
+   - [Complete this worksheet](https://docs.google.com/document/d/1p1w98FV76y89UorG4HmuQCCy-dtm0lvLZASU-0eXQWQ/edit).
+   - Work in pairs. Due in 2 weeks. Create and/or manipulate an image or video at the pixel level. 
+   - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
+
+* READ AND WATCH:
+   * [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (Don't worry about Rune.js example code.) | [Accompanying code examples written in p5.js](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+   * [Make your pictures beautiful with a touch of deep learning magic](https://towardsdatascience.com/make-your-pictures-beautiful-with-a-touch-of-machine-learning-magic-31672daa3032) v. [The Mona Lisa](https://en.wikipedia.org/wiki/Mona_Lisa)
+   * [Introduction to Neural Networks and Pixel Analysis](https://www.youtube.com/watch?v=aircAruvnKk) (20 minutes, but be prepared to spend an hour. Don't try to watch on 2x speed.)
+
