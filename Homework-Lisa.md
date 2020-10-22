@@ -50,12 +50,21 @@ If you find yourself struggling, remember that you have many forms of support th
 ## Week 1 — Oct 23, 2020
 
 ### Class Notes
- 
-
 
 ### Assignments 
 
-* [Complete this worksheet]()
-* 
+* [Complete this worksheet](https://docs.google.com/document/d/1y0cRJaWxegSIgYGaGc6KqGjNv845MQO3vv7bbGCT2Uo/edit?usp=sharing)
+* Make a sketch using an image, video or live video (webcam) at the pixel level. Consider making an interactive "mirror" using the webcam. How can you manipulate the pixels to surprise, delight, upset or confuse the user?
 * Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your sketch.
 * Add sketch, documentation and a question to the [homework form](https://forms.gle/hrDHHDMpoDFgUZZ27) the evening before class.
+
+### Read / Watch for Next Class 
+
+* [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (Don't worry about Rune.js example code.)
+* [Hue, value, saturation](http://learn.leighcotnoir.com/artspeak/elements-color/hue-value-saturation/)
+* [Examples for Computational Color](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+* Optional — [More Tutorials and Examples](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#more-tutorials-and-examples)
+* [GAN 2.0: NVIDIA’s Hyperrealistic Face Generator](https://syncedreview.com/2018/12/14/gan-2-0-nvidias-hyperrealistic-face-generator/) v. [How Da Vinci 'Augmented Reality'—More Than 500 Years Ago](https://www.theatlantic.com/video/index/542025/leonardo-da-vinci-augmented-reality-mona-lisa/)
+* [What is Machine Learning?](https://www.youtube.com/watch?v=LvIa0-ZKCrc) 
+* Optional — If you want to go deeper [Introduction to Neural Networks and Pixel Analysis](https://www.youtube.com/watch?v=aircAruvnKk) (20 minutes, but be prepared to spend an hour. Don't try to watch on 2x speed.)
+* Optional — If you want to go deeper [A Beginner's Guide to Machine Learning with ml5.js](https://www.youtube.com/watch?v=jmznx0Q1fP0) 
