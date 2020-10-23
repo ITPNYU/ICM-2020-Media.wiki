@@ -66,7 +66,7 @@ If you find yourself struggling, remember that you have many forms of support th
 
 ### Read / Watch for Next Class 
 
-* Watch _before_ doing homework: [Coding Train Videos 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+* Watch _before_ doing homework: [Async content](https://nyu.zoom.us/rec/play/t1_eItwIU2xSEYQGaZhE3zz5uy4uvXl5Lf0NeKKI-952yYLTCDDC5mapa6fZYaOaYd5Sl0Y4xuUK_OlS.0s4LW68SAIjRM3RJ?continueMode=true) and [Coding Train Videos 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
 * [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (Don't worry about Rune.js example code.)
 * [Hue, value, saturation](http://learn.leighcotnoir.com/artspeak/elements-color/hue-value-saturation/)
 * [Examples for Computational Color](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
