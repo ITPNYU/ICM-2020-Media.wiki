@@ -6,7 +6,7 @@
    - [Complete this worksheet](https://docs.google.com/document/d/1X6bmZLUp5IAART84vHZANDorWO3hXi9KVj6qrRRS3bw/edit?usp=sharing).
    - Work in pairs. Due in 2 weeks. Create and/or manipulate an image or video at the pixel level. 
    - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
-   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
+   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/02_pixels.md)
 
 * READ AND WATCH:
    * [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (Don't worry about Rune.js example code.) | [Accompanying code examples written in p5.js](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
