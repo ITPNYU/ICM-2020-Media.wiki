@@ -50,6 +50,7 @@ If you find yourself struggling, remember that you have many forms of support th
 ## Week 1 — Oct 23, 2020
 
 ### Class Notes
+* [Google slides](https://docs.google.com/presentation/d/1L3dkmxCKadqv1575c13Ic6FRjcDXFgyOdJeVFIqSB1Q/edit?usp=sharing)
 * Class Example 1 — [get and set](https://editor.p5js.org/lisajamhoury/sketches/LBgFH1RF8)
 * Class Example 2 — [Cat color picker with get and set](https://editor.p5js.org/lisajamhoury/sketches/PM1J_6EqYw)
 * Class Example 3 — [Pixel array basics](https://editor.p5js.org/lisajamhoury/sketches/DUaE4KLlx) | See [async video](https://nyu.zoom.us/rec/share/XtgNPt3SzGbiIDjQL10XNKbMVB5SlOvZE3rJB74sGG4SN3NX17Af7TVi6HE_e0_Q.yl0A1FzC8cQ8y2q9) for explanation
