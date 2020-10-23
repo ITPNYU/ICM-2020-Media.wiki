@@ -53,7 +53,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * Class Example 1 — [get and set](https://editor.p5js.org/lisajamhoury/sketches/LBgFH1RF8)
 * Class Example 2 — [Cat color picker with get and set](https://editor.p5js.org/lisajamhoury/sketches/PM1J_6EqYw)
 * Class Example 3 — [Pixel array basics](https://editor.p5js.org/lisajamhoury/sketches/DUaE4KLlx) | See [async video](https://nyu.zoom.us/rec/share/XtgNPt3SzGbiIDjQL10XNKbMVB5SlOvZE3rJB74sGG4SN3NX17Af7TVi6HE_e0_Q.yl0A1FzC8cQ8y2q9) for explanation
-* Class Example 4 — [Webcam background removal](https://editor.p5js.org/lisajamhoury/sketches/zdx7KtsTM)| See [async video](https://nyu.zoom.us/rec/share/XtgNPt3SzGbiIDjQL10XNKbMVB5SlOvZE3rJB74sGG4SN3NX17Af7TVi6HE_e0_Q.yl0A1FzC8cQ8y2q9) for explanation
+* Class Example 4 — [Webcam background removal](https://editor.p5js.org/lisajamhoury/sketches/zdx7KtsTM) | See [async video](https://nyu.zoom.us/rec/share/XtgNPt3SzGbiIDjQL10XNKbMVB5SlOvZE3rJB74sGG4SN3NX17Af7TVi6HE_e0_Q.yl0A1FzC8cQ8y2q9) for explanation
 * Class Example 5 — [Webcam pixel array graphics](https://editor.p5js.org/lisajamhoury/sketches/RZFJXcGTw)| See [async video](https://nyu.zoom.us/rec/share/XtgNPt3SzGbiIDjQL10XNKbMVB5SlOvZE3rJB74sGG4SN3NX17Af7TVi6HE_e0_Q.yl0A1FzC8cQ8y2q9) for explanation
 
 ### Assignments 
