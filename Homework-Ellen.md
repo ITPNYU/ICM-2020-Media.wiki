@@ -82,7 +82,7 @@ Meeting Monday, October 26 @ 8:00PM - 10:30PM ET
   - AI Responsibility and Bias
     - [Algorithmic Accountability: A Primer](https://datasociety.net/wp-content/uploads/2018/04/Data_Society_Algorithmic_Accountability_Primer_FINAL-4.pdf)
     - [AI ‘Emotion Recognition’ can’t be Trusted](https://theverge.com/2019/7/25/8929793/emotion-recognition-analysis-ai-machine-learning-facial-expression-review)
-  - ml5.js Coding Train Tutorials (~1  hr)
+  - ml5.js Coding Train Tutorials (~1 hr including optional video)
     - [A Beginner's Guide to Machine Learning with ml5.js](https://www.youtube.com/watch?v=jmznx0Q1fP0&feature=youtu.be&list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
     - [Pose Estimation with PoseNet in ml5.js](https://thecodingtrain.com/learning/ml5/7.1-posenet.html)
     - (Optional) [Google's Teachable Machine and ml5.js for Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
