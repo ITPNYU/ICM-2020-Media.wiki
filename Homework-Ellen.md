@@ -55,7 +55,7 @@ Meeting Monday, October 26 @ 8:00PM - 10:30PM ET
 - [Week 8 Curriculum Resources](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md)
 - [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
 - Allison Parrish's tutorials: [Media: Images](https://creative-coding.decontextualize.com/media/) | [Working with Video](https://creative-coding.decontextualize.com/video/)
-- Video [p5 Editor Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) (~7 min)
+-[p5 Editor Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) (~7 min)
 - p5 Demo Sketches
   - TBA
 
