@@ -5,7 +5,7 @@ Welcome to ICM Section 7's Wiki Page!
 - [Guidelines](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-guidelines)
 - [Submitting Homework Assignments](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-submitting-homework-assignments)
 - [Support](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-support)
-- [Week 8 Pixels](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-8-pixels)
+- [Week 8 Images and Video](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-8-images-and-video)
 
 
 ## ☆ Contacting Ellen
@@ -46,6 +46,43 @@ If you find yourself struggling, there are many forms of support at ITP:
 - [Need help asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
 
-## ☆ Week 8 Pixels
+## ☆ Week 8 Images and Video
 
 Meeting Monday, October 26 @ 8:00PM - 10:30PM ET
+
+### 📚 Resources
+
+- [Week 8 Curriculum Resources](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md)
+- [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
+- Allison Parrish's tutorials: [Media: Images](https://creative-coding.decontextualize.com/media/) | [Working with Video](https://creative-coding.decontextualize.com/video/)
+- Video [p5 Editor Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) (~7 min)
+- p5 Demo Sketches
+  - TBA
+
+### 👉 Assignment
+
+- Test yourself: [complete Week 8 Worksheet](https://docs.google.com/document/d/1eSPSLMnPjXODsGwDJFm0MItYq6EuNmLe5HE2gHpqfXc/edit?usp=sharing)
+- Create and/or manipulate an image, video, or live video (webcam) at the pixel level. How can you manipulate the pixels to surprise, delight, upset, or confuse the user? Document your process in a blog post and include links to other projects that serve as references, inspiration, or deal with similar ideas as your sketch. Submit your blog post with sketch the day before class using the homework form.
+- Royalty-free media options but credit the author! [Unsplash](https://unsplash.com/) | [Videvo](https://www.videvo.net) | [Videezy](https://www.videezy.com/)
+- Tip: use [VLC](https://www.videolan.org/vlc/index.html) > File > Convert / Stream > Customize > Video codec to downsize video files
+- Possible Inspiration: [Nam Jun Paik](https://www.youtube.com/results?search_query=nam+june+paik) | [Danny Rozin](http://www.smoothware.com/danny/) | [David Hockney’s “Joiners”]() | [Jenny Odell Garbage Selfie](https://www.jennyodell.com/garbage.html) | [Mirror and Photobooth Tutorials](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md) | [Slit-Scan Tutorial](https://www.youtube.com/watch?v=YqVbuMPIRwY), [Examples](http://www.flong.com/texts/lists/slit_scan/) | [ITP Resident August Luhrs' Pushin' Pusheen Pixels](https://github.com/itpresidents/icm-help-sessions-2020/blob/master/session-06/session-06-example.md) | [2D Water Ripple Coding Challenge](https://thecodingtrain.com/CodingChallenges/102-2d-water-ripple.html)
+
+
+### 📺 Watch / Read for Next Week
+
+- Human Vision
+  - [Hue, Value, Saturation](http://learn.leighcotnoir.com/artspeak/elements-color/hue-value-saturation/)
+  - [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (don't worry about Rune.js example code)
+  - [How Da Vinci 'Augmented Reality' — More Than 500 Years Ago](https://www.theatlantic.com/video/index/542025/leonardo-da-vinci-augmented-reality-mona-lisa/) (~3 min)
+- Computer Vision
+  - Machine Learning Into (gets technical, but try to get a general sense) (~45 min)
+    - [A visual and intuitive understanding of deep learning, CNNs](https://www.youtube.com/watch?v=Oqm9vsf_hvU) 0:00 - 9:40 
+    - [But what is a Neural Network? Intro to Pixel Analysis](https://www.youtube.com/watch?v=aircAruvnKk) 
+    - [Seeing Machines Think](https://youtu.be/ugkfmHBW74Q?t=1570) 26:10 - 40:00 
+  - AI Responsibility and Bias
+    - [Algorithmic Accountability: A Primer](https://datasociety.net/wp-content/uploads/2018/04/Data_Society_Algorithmic_Accountability_Primer_FINAL-4.pdf)
+    - [AI ‘Emotion Recognition’ can’t be Trusted](https://theverge.com/2019/7/25/8929793/emotion-recognition-analysis-ai-machine-learning-facial-expression-review)
+  - ml5.js Coding Train Tutorials (~1  hr)
+    - [A Beginner's Guide to Machine Learning with ml5.js](https://www.youtube.com/watch?v=jmznx0Q1fP0&feature=youtu.be&list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
+    - [Pose Estimation with PoseNet in ml5.js](https://thecodingtrain.com/learning/ml5/7.1-posenet.html)
+    - (Optional) [Google's Teachable Machine and ml5.js for Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
