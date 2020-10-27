@@ -57,7 +57,10 @@ Meeting Monday, October 26 @ 8:00PM - 10:30PM ET
 - Allison Parrish's tutorials: [Media: Images](https://creative-coding.decontextualize.com/media/) | [Working with Video](https://creative-coding.decontextualize.com/video/)
 - [p5 Editor Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) (~7 min)
 - p5 Demo Sketches
-  - TBA
+  - [Canvas Pixel Array](https://editor.p5js.org/enickles/sketches/Ju6DU0R4g) | [Images with Pixel Brushes](https://editor.p5js.org/enickles/sketches/sjajI9W9JH) | [Image with Pixel Array](https://editor.p5js.org/enickles/sketches/i1vUSp8pn)
+  - [Video File Pixelated](https://editor.p5js.org/enickles/sketches/wAjSd7cJ-) | [Video File Pixelated (Brightness)](https://editor.p5js.org/enickles/sketches/r54GsODub) | [Columns of Video Pixels](https://editor.p5js.org/enickles/sketches/7ZmQ445Vy)
+  - [Webcam with Pixel Array](https://editor.p5js.org/enickles/sketches/SBvphEpGZ) | [Webcam with Pixel Brush](https://editor.p5js.org/enickles/sketches/spmBO_g8M)
+
 
 ### 👉 Assignment
 
