@@ -1,6 +1,11 @@
 ## Week 8
 * RESOURCES FROM CLASS:
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md)
+   - Field of Red: [point()](https://editor.p5js.org/icm4.0/sketches/YVa5ucgZ6) | [createImage()](https://editor.p5js.org/icm4.0/sketches/nQexsZ4wH)
+   - [Green cat](https://editor.p5js.org/icm4.0/sketches/apeAjKAoG)
+   - [Erase the middle of the cat](https://editor.p5js.org/icm4.0/sketches/GoJh3mBN9)
+   - [Randomize the cat over time](https://editor.p5js.org/icm4.0/sketches/CGH2ho3jP)
+   - [Color in the Cat with the Mouse](https://editor.p5js.org/icm4.0/sketches/vSDysR60p)
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1X6bmZLUp5IAART84vHZANDorWO3hXi9KVj6qrRRS3bw/edit?usp=sharing).
