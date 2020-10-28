@@ -8,6 +8,7 @@
    - [Erase the middle of the cat](https://editor.p5js.org/icm4.0/sketches/GoJh3mBN9)
    - [Randomize the cat over time](https://editor.p5js.org/icm4.0/sketches/CGH2ho3jP)
    - [Color in the Cat with the Mouse](https://editor.p5js.org/icm4.0/sketches/vSDysR60p)
+   - [Webcam Pixelated Mirror](https://editor.p5js.org/icm4.0/sketches/Zf1oU3YNv)
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1X6bmZLUp5IAART84vHZANDorWO3hXi9KVj6qrRRS3bw/edit?usp=sharing).
