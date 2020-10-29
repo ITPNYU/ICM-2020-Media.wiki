@@ -23,5 +23,5 @@
    * [Introduction to Neural Networks and Pixel Analysis](https://www.youtube.com/watch?v=aircAruvnKk) (20 minutes, but be prepared to spend an hour. Don't try to watch on 2x speed.)
 
 #### ASK
-   * Post a 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   * Post a 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm005_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
