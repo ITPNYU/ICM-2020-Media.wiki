@@ -3,7 +3,7 @@
 - [Getting Support](#support)
 - Class Outlines and Assignments
   - [Week 8. Pixels](#Week-8-Pixels-I)
-  - [Week 9. Pixels](#Week-8-Pixels-II)
+  - [Week 9. Pixels](#Week-9-Pixels-II)
 
 ## Guidelines
 
@@ -24,9 +24,9 @@ There are worksheets (linked below) to practice the concepts introduced in this 
 
 #### Weekly Blog Post
 
-To submit all other assignments (i.e. your blog posts or other documentation), use [this homework form](https://docs.google.com/forms/d/e/1FAIpQLSfAi0AsvP9uThlifLJ0a5lBd2IhLbi_l8HQVZl1uPmkY4cDAA/viewform?usp=sf_link).
+To submit all other assignments (i.e. your blog posts or other documentation), use [this homework form](https://forms.gle/yyCZdhnU7Gi7KB5Z6).
 
-Here is the spreadsheet with [everyone's responses](https://docs.google.com/spreadsheets/d/12rUbWnYGPtn-gRwx-u0wOmIDR_aboqfweA_t4uA2ZZY/edit#gid=1848555936).
+Here is the spreadsheet with [everyone's responses](https://docs.google.com/spreadsheets/d/11iuiJR1OJCnadqRL_Ouw_f_vmL79k35UG0WEd2CWqA8/edit?usp=sharing).
 
 ## Support
 
