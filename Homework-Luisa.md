@@ -68,6 +68,7 @@ If you find yourself struggling, there are many forms of support at ITP:
 
 * RESOURCES FROM CLASS:
    - [Pixels Part 2: Color](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/02_pixels.md)
+   - From Game to Algorithm: [Specimen](https://www.wired.co.uk/article/project-crayon)
    - [Color Perception Worksheet](https://docs.google.com/document/d/1MKR-7ElRszqw71ZrXQllcJHCt3Zr61fwEWkXjPAkVpo/edit) 
    - [Complementary Colors](https://editor.p5js.org/luisa/sketches/r1JEKTq4C)
    - [Digital Color Meter](https://editor.p5js.org/luisa/sketches/1aydSTF8C)
