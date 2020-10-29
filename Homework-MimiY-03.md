@@ -38,7 +38,7 @@
       - Position and size screen elements in relation to the canvas width and height.
       - If your image is not big enough to fill the entire screen, be mindful about the color you select for the canvas.   
    - Create a blog post documenting your work. Address / include the following:
-      - 5-10 words that describe the experience.
+      - 5-10 words that describe the alternate reality you've created.
       - Links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
    - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/02_pixels.md)
 
