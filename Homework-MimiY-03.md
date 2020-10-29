@@ -43,7 +43,7 @@
    - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/02_pixels.md)
 
 * READ AND WATCH:
-   * [Videos 17.1, 17.3, 17.4, 17.8, 17.11](https://youtu.be/Pn1g1wjxl_0?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW) | [Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
+   * [Videos 17.1-17.11, Focus on 17.1, 17.3, 17.4, 17.8, 17.11](https://youtu.be/Pn1g1wjxl_0?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW) | [Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
    *  Chapter 13 through Ex. 13.3 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
    * [More sound stuff](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md)
 
