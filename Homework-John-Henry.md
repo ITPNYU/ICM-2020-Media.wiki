@@ -15,6 +15,8 @@ ICM-Media begins on week 8.
 - [Submitting Homework Assignments](#-submitting-homework-assignments)
 - [Support](#-support)
 
+---
+
 - [Week 8 Images and Pixels](#-week-8-images-and-pixels)
 
 ---
