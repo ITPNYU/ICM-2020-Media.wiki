@@ -75,3 +75,30 @@ If you find yourself struggling, remember that you have many forms of support th
 * [What is Machine Learning?](https://www.youtube.com/watch?v=LvIa0-ZKCrc) 
 * Optional — If you want to go deeper [Introduction to Neural Networks and Pixel Analysis](https://www.youtube.com/watch?v=aircAruvnKk) (20 minutes, but be prepared to spend an hour. Don't try to watch on 2x speed.)
 * Optional — If you want to go deeper [A Beginner's Guide to Machine Learning with ml5.js](https://www.youtube.com/watch?v=jmznx0Q1fP0) 
+
+## Week 2 — Oct 30, 2020
+
+### Class Notes
+* [Google slides](https://docs.google.com/presentation/d/1OHJFyNOoKgJ60ZM4_Z1LnrZQ8iSD9NHDht33V_KZgao/edit?usp=sharing)
+* Class Example 1 — []()
+
+### Links 
+
+* [Processing / p5.js Tutorial: What is lerp? (Linear Interpolation)](https://www.youtube.com/watch?v=8uLVnM36XUc)
+
+### Assignments 
+
+* [Do the worksheet](https://docs.google.com/document/d/1Z8q1TItjn1u8cbROC1x0BKj_WDsn_i3Jocyo7rhEvMI/edit?usp=sharing)
+* Choose between Option 1 and 2 below. You only need to do one!
+* OPTION 1: Create a sketch that uses color. The sketch must be interactive or develop over time. Can you use color to evoke a specific feeling? Or a series of changing emotions as the sketch progresses? 
+* OPTION 2: Create a sketch using ml5. How can you use this technology in an expressive manner? 
+* Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your sketch.
+* Add sketch, documentation and a question to the [homework form](https://forms.gle/hrDHHDMpoDFgUZZ27) the evening before class. 
+
+### Read / Watch for Next Class 
+
+* [Sound Video Tutorials, Basics and Visualizations](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md#video-tutorials) OR [Equivalent in p5.js book](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md#getting-started-with-p5js-book)
+* [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html) | [LA Times Article](https://www.latimes.com/science/sciencenow/la-sci-sn-pop-music-trends-20150505-story.html)
+* Optional — [What is consciousness?](https://www.wnycstudios.org/podcasts/radiolab/segments/91503-the-unconscious-toscanini-of-the-brain)
+* Optional — [Problems with FFT](http://sites.music.columbia.edu/cmc/MusicAndComputers/chapter3/03_05.php)
+* Optional — [Measuring the Evolution of Contemporary Western Popular Music](https://www.nature.com/articles/srep00521): Abstract and Introduction
