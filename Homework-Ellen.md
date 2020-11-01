@@ -74,7 +74,7 @@ Meeting Monday, October 26 @ 8:00PM - 10:30PM ET
 ### 📺 Watch / Read for Next Week
 
 - Human Vision
-  - [Hue, Value, Saturation](http://learn.leighcotnoir.com/artspeak/elements-color/hue-value-saturation/)
+  - [Hue, Value (aka Brightness), Saturation)](http://learn.leighcotnoir.com/artspeak/elements-color/hue-value-saturation/)
   - [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (don't worry about Rune.js example code)
   - [How Da Vinci 'Augmented Reality' — More Than 500 Years Ago](https://www.theatlantic.com/video/index/542025/leonardo-da-vinci-augmented-reality-mona-lisa/) (~3 min)
 - Computer Vision
