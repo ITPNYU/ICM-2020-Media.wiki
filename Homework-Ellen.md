@@ -6,6 +6,7 @@ Welcome to ICM Section 7's Wiki Page!
 - [Submitting Homework Assignments](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-submitting-homework-assignments)
 - [Support](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-support)
 - [Week 8 Images and Video](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-8-images-and-video)
+- [Week 9 Human | Computer Vision]()
 
 
 ## ☆ Contacting Ellen
@@ -89,3 +90,37 @@ Meeting Monday, October 26 @ 8:00PM - 10:30PM ET
     - [A Beginner's Guide to Machine Learning with ml5.js](https://www.youtube.com/watch?v=jmznx0Q1fP0&feature=youtu.be&list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
     - [Pose Estimation with PoseNet in ml5.js](https://thecodingtrain.com/learning/ml5/7.1-posenet.html)
     - (Optional) [Google's Teachable Machine and ml5.js for Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
+
+## ☆ Week 9 Human |. Computer Vision
+
+Meeting Monday, November 2 @ 8:00PM - 10:30PM ET
+
+### 📚 Resources
+
+- [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
+- Human Vision, Color Theory Resources & p5 Demos
+  - [Week 9 Curriculum Resources](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/02_pixels.md)
+  - Color Modes [RGB vs HSB vs HSL](https://editor.p5js.org/enickles/sketches/IOyfT5sN5) | [HSB vs HSL Color Wheels](https://editor.p5js.org/enickles/sketches/cFI4sp-NA)
+  - HSB & HSL Color Schemes [HSB Monochromatic](https://editor.p5js.org/enickles/sketches/2xrQSzqtR) | [Complementary](https://editor.p5js.org/enickles/sketches/15K-6_8Au) | [Analogous](https://editor.p5js.org/enickles/sketches/h5NstC8YO) | [Triadic](https://editor.p5js.org/enickles/sketches/zwe67MENq) | [Tetradic](https://editor.p5js.org/enickles/sketches/gL0VPb9J4)
+  - Computationally Generated Palettes [HSB Monochrome(S vs B)](https://editor.p5js.org/enickles/sketches/x3blHA5uJ) | [HSL Monochrome (S vs L)](https://editor.p5js.org/enickles/sketches/FCD8ahhw8) | [HSB Random Analogous Hues](https://editor.p5js.org/enickles/sketches/8Bpc7iBmY) | [HSB Random Hues, Brightness](https://editor.p5js.org/enickles/sketches/Pmt8OW4Wb) | [HSB Random Hues, Saturation, Brightness](https://editor.p5js.org/enickles/sketches/p_5_od_pt)
+  - Zoom Backgrounds: [HSB Animated Gradient](https://editor.p5js.org/enickles/sketches/Eeiq39Qul) | [RGB Animated Gradient](https://editor.p5js.org/enickles/sketches/wk_7wg-Nn)
+- Computer Vision, Pose Detection Resources & p5 Demos
+  - [PoseNet All Keypoints](https://editor.p5js.org/enickles/sketches/Wqwidx12a) | Drawing with PoseNet | PoseNet Keypoint as Slider | [ml5 Reference, p5 Examples](https://learn.ml5js.org/#/reference/posenet?id=examples)
+  - Projects [Maya Man PoseNet Sketchbook](https://googlecreativelab.github.io/posenet-sketchbook/) | [Body, Movement, Language: AI Sketches With Bill T. Jones](https://experiments.withgoogle.com/billtjonesai) | [Charlie Gerard Qua*run*tine](https://charliegerard.dev/project/quaruntine) & [Beat pose](https://charliegerard.dev/project/beat-pose/) | [Vibert Thio ITP Web Olympic](https://vibertthio.com/web-olympic/) | [Richard Yee Touch Type: Interactive Typography](https://experiments.withgoogle.com/touch-type) | [Casher Drawing with Body](http://cmuems.com/2018/60212f/casher/10/12/casher-body/)
+
+### 👉 Assignment
+- No worksheet this week!
+- Create an experience manipulating image(s) and/or video(s) that tells a story (at the least, it must have a beginning and an end).  Questions to consider: How might you use color to evoke a specific feeling or a series of changing emotions as the experience progresses?  If there is interaction (mouse, keyboard, movement, etc.), how might the type and manner of interaction(s) contribute to the intended meaning(s) of the piece?
+  - Work with a partner or in a group of 3. If you already have a group, mark yourself green [here](https://docs.google.com/spreadsheets/d/1e1k818j87_nBiCUGPAES4wWdEYgOXLT6l3oc0rdrpgg/edit#gid=0) by November 3 at 10:00PM ET. After that I will assign unpaired folks to random groups.
+  - Next week we will experience it fullscreen so...
+    - createCanvas(windowWidth, windowHeight);
+    - Position and size screen elements in relation to the canvas width and height.
+    - If the experience does not fill the entire screen, be mindful about the color you select for the canvas.
+    - These p5 functions might be useful, too: [windowResized](https://p5js.org/reference/#/p5/windowResized) and [fullscreen](https://p5js.org/reference/#/p5/fullscreen).
+  -  Each person should write a blog post documenting their work and include the following:
+     - 5-10 words that describe the experience.
+     - Links to other projects that serve as references, inspiration, or deal with similar ideas as the piece.
+  - Submit blog posts with the sketch the day before class using the homework form. 
+
+### 📺 Watch / Read for Next Week
+- Videos [17.1 - 17.5, 17.8 -  7.11](https://www.youtube.com/playlist?list=PLhtCRX3uQB_OEgUWnrj3A7_xEPGKr1LTf) (~1 hr 45 min) | [Code](https://github.com/CodingTrain/website/tree/main/Tutorials/P5JS/p5.js_sound)
