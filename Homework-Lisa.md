@@ -80,7 +80,11 @@ If you find yourself struggling, remember that you have many forms of support th
 
 ### Class Notes
 * [Google slides](https://docs.google.com/presentation/d/1OHJFyNOoKgJ60ZM4_Z1LnrZQ8iSD9NHDht33V_KZgao/edit?usp=sharing)
-* Class Example 1 — []()
+* Class Example 1 — [HSB Demo](https://editor.p5js.org/lisajamhoury/sketches/CZOtimFh4)
+* Class Example 2 — [Gradient clover](https://editor.p5js.org/lisajamhoury/sketches/faAW3goyp)
+* Class Example 3 — [Lerp ball](https://editor.p5js.org/lisajamhoury/sketches/qYVSaa8WO)
+* Class Example 4 — [Lerp color gradient](https://editor.p5js.org/lisajamhoury/sketches/F6AcP8beh)
+* Class Example 5 — ml5 Style Transfer | [Reference](https://learn.ml5js.org/#/reference/style-transfer) | [Code](https://editor.p5js.org/ml5/sketches/3_J7IA680K)  
 
 ### Links 
 
