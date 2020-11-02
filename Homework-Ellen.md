@@ -6,7 +6,7 @@ Welcome to ICM Section 7's Wiki Page!
 - [Submitting Homework Assignments](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-submitting-homework-assignments)
 - [Support](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-support)
 - [Week 8 Images and Video](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-8-images-and-video)
-- [Week 9 Human | Computer Vision]()
+- [Week 9 Human | Computer Vision](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-9-human--computer-vision)
 
 
 ## ☆ Contacting Ellen
