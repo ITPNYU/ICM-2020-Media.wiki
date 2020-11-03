@@ -91,7 +91,7 @@ Meeting Monday, October 26 @ 8:00PM - 10:30PM ET
     - [Pose Estimation with PoseNet in ml5.js](https://thecodingtrain.com/learning/ml5/7.1-posenet.html)
     - (Optional) [Google's Teachable Machine and ml5.js for Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
 
-## ☆ Week 9 Human |. Computer Vision
+## ☆ Week 9 Human | Computer Vision
 
 Meeting Monday, November 2 @ 8:00PM - 10:30PM ET
 
