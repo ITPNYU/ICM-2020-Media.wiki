@@ -110,7 +110,7 @@ Meeting Monday, November 2 @ 8:00PM - 10:30PM ET
 
 ### 👉 Assignment
 - No worksheet this week!
-- Create an experience manipulating image(s) and/or video(s) that tells a story (at the least, it must have a beginning and an end).  Questions to consider: How might you use color to evoke a specific feeling or a series of changing emotions as the experience progresses?  If there is interaction (mouse, keyboard, movement, etc.), how might the type and manner of interaction(s) contribute to the intended meaning(s) of the piece?
+- Create an experience manipulating image(s) and/or video(s) that tells a story (at the least, it must have a beginning and an end).  Questions to consider: How might you use color to evoke a specific feeling or a series of changing emotions as the experience progresses?  If there is interaction (mouse, keyboard, movement, etc.), how might the type and manner of interaction(s) contribute to the intended experience of the piece?
   - Work with a partner or in a group of 3. If you already have a group, mark yourself green [here](https://docs.google.com/spreadsheets/d/1e1k818j87_nBiCUGPAES4wWdEYgOXLT6l3oc0rdrpgg/edit#gid=0) by November 3 at 10:00PM ET. After that I will assign unpaired folks to random groups.
   - Next week we will experience it fullscreen so...
     - createCanvas(windowWidth, windowHeight);
