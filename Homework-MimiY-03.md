@@ -6,6 +6,7 @@
    - [Slit-scan](https://editor.p5js.org/icm4.0/sketches/zCLTiQ4su)
    - [Slit-scan video](https://editor.p5js.org/icm4.0/sketches/Cx6rvfvQD)
    - [Color Theory Examples](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+   - [Miro](https://miro.com/app/board/o9J_kg8rkZQ=/)
 
 * DO:
    - Work in pairs. Due next week. Create a 1 minute experience by manipulating an image or video to create an alternate visual reality. 
