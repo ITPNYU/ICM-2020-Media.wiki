@@ -106,3 +106,52 @@ If you find yourself struggling, remember that you have many forms of support th
 * Optional — [What is consciousness?](https://www.wnycstudios.org/podcasts/radiolab/segments/91503-the-unconscious-toscanini-of-the-brain)
 * Optional — [Problems with FFT](http://sites.music.columbia.edu/cmc/MusicAndComputers/chapter3/03_05.php)
 * Optional — [Measuring the Evolution of Contemporary Western Popular Music](https://www.nature.com/articles/srep00521): Abstract and Introduction
+
+## Week 3 — Nov 6, 2019
+
+### Class Notes
+
+* [Google Slides](https://docs.google.com/presentation/d/1HeeCL829QI7v1syqzaR8SbCZcZ99TDoTg9eAAV3k3Lw/edit?usp=sharing) | [Bell](https://www.dropbox.com/s/8ittuaiyi8z4r34/bell.wav?dl=0) | [Thunder](https://www.dropbox.com/s/ezzeupa4xlcdzas/thunder.wav?dl=0)
+* Class Example 1 — 
+
+### Reference Links 
+
+* [Music and Computers: What is Sound?](http://sites.music.columbia.edu/cmc/MusicAndComputers/chapter1/01_01.php)
+* [Smarter Everyday: What is the fourier series](https://www.youtube.com/watch?v=ds0cmAV-Yek) — The concept explained in this video is the same concept that is used to create sound waves in FFT.  
+* [Chrome Music Labs](https://musiclab.chromeexperiments.com/Experiments) — Some inspiration
+* [freesound.org](https://freesound.org/) | [soundofpicture.com](https://www.soundofpicture.com/) — Places to get free/cheap sound 
+* [Using Soundflower to record your internal computer audio](https://www.notion.so/Record-Your-Internal-Computer-Audio-3785cdad539841b4b54505db24f6ae83)
+
+### Assignments
+
+* [Complete this worksheet](https://docs.google.com/document/d/1kv-umpGfFaR2xsaXIjcAJCj2Ehrj_bE8sdoBOrSuTTc/edit?usp=sharing)
+* Create a sketch that analyzes sound and translates it into something visual. Use live or recorded audio. Use color, video, images, pixels or whatever you fancy to represent the sound. Some ideas: imagine you are visualizing music for people who cannot hear. Can your visualization be as expressive as the music itself? Or maybe you are visualizing the differences in noise pollution in different cities? What does the sound of different cities _look_ like? 
+* Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your sketch. 
+* Add sketch, documentation and a question to [the homework form](https://forms.gle/hrDHHDMpoDFgUZZ27) the evening before class. 
+
+### Read / Watch for Next Class 
+
+#### Read 
+* We will discuss the Yotam Mann readings in class next week. Please make sure you've read and processed them. They are short :) 
+* [What is Music by Yotam Mann](https://tambien.github.io/InteractiveMusic/module/what_is_music)
+* [Listening and Interaction by Yotam Mann](https://tambien.github.io/InteractiveMusic/module/listening)
+* [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
+* [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) — Focus on the last example: "But they sometimes behave so strangely."
+
+#### Tutorials 
+* [17.5: Adding Sound Effects - video tutorial](https://youtu.be/40Me1-yAtTc?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+* [17.6: Sound Synthesis - video tutorial](https://youtu.be/Bk8rLzzSink?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW) | [Code](https://editor.p5js.org/p5/sketches/S1xN4x1muQ)
+* [17.7: ADSR Envelope - video tutorial](https://youtu.be/wUSva_BnedA?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+* [SoundRecorder()](http://p5js.org/reference/#/p5.SoundRecorder) | [Record and Loop](https://editor.p5js.org/icm4.0/sketches/8-VXVgaJO) | [More resources](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
+
+#### Inspiration
+* [Zimoun : Compilation Video 3.8 (2019)](https://vimeo.com/7235817)
+* [MAAT Museum - João Onofre Project](https://vimeo.com/293932242) password: maat
+* [Oscilloscope Music - (Drawing with Sound) - Smarter Every Day 224](https://www.youtube.com/watch?v=4gibcRfp4zA)
+* [Patatap](https://www.patatap.com/)
+* [Plink](http://dinahmoelabs.com/_plink/) Set a timer! Or you could play all night... 
+
+#### Optional — Scales and Rhythm 
+* Optional — [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas) 
+* Optional — Generating Pitch — [Ear training interface](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) | [Random Melody](https://editor.p5js.org/icm4.0/sketches/ZKT1AJH7b) | [Diatonic Melody](https://editor.p5js.org/icm4.0/sketches/mpq_6qLVe) | [noise()](https://p5js.org/reference/#/p5/noise) | [tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)
+* Optional — Building Rhythms — [Framecount Drum](https://editor.p5js.org/icm4.0/sketches/jfekXn-px) | [Framecount Drum with Shifting Syncopation](https://editor.p5js.org/icm4.0/sketches/elIT5rHVV) | [Building a Polyrhythm](https://editor.p5js.org/icm4.0/sketches/LMUYZNBNj) | [Geometry as Rhythm](https://www.youtube.com/watch?v=MwKtgDNyGYk) | [Geometry as Rhythm](https://editor.p5js.org/icm4.0/sketches/uryD8XmJD)
