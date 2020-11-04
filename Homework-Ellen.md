@@ -123,4 +123,4 @@ Meeting Monday, November 2 @ 8:00PM - 10:30PM ET
   - Submit blog posts with the sketch the day before class using the homework form. 
 
 ### 📺 Watch / Read for Next Week
-- Videos [17.1 - 17.5, 17.8 -  7.11](https://www.youtube.com/playlist?list=PLhtCRX3uQB_OEgUWnrj3A7_xEPGKr1LTf) (~1 hr 45 min) | [Code](https://github.com/CodingTrain/website/tree/main/Tutorials/P5JS/p5.js_sound)
+- Sound Video Tutorials: Basics and Visualizations [17.1 - 17.5, 17.8 -  7.11](https://www.youtube.com/playlist?list=PLhtCRX3uQB_OEgUWnrj3A7_xEPGKr1LTf) (~1 hr 45 min) | [Code](https://github.com/CodingTrain/website/tree/main/Tutorials/P5JS/p5.js_sound)
