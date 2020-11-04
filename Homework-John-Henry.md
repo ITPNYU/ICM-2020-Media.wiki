@@ -18,6 +18,7 @@ ICM-Media begins on week 8.
 ---
 
 - [Week 8 Images and Pixels](#-week-8-images-and-pixels)
+- [Week 9 Pixels and Color](#-week-9-pixels-and-color)
 
 ---
 
@@ -382,3 +383,27 @@ If you prefer to read:
 ### 📺 Watch / Read - for next week
 
 - [Do readings from the syllabus](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/02_pixels.md)
+
+---
+
+## ☆ Week 9 Pixels and Color
+
+### 📚 Resources
+
+- [Week 9 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/02_pixels.md)
+- [Week 9 Class Sketches](https://editor.p5js.org/jht1493/collections/4fE4Q_kUE)
+- [Week 9 Class Slides](https://docs.google.com/presentation/d/189_XG_35px1QOoBzsy7yBx9KPqfeIhJi_-0oOUdHAjQ/edit#slide=id.g9f032d5495_1_135)
+
+### 👉 Assignment
+
+- [Complete this worksheet](https://docs.google.com/document/d/1UlZdgu-J8YzCor5NVW62Kq-TVYbej_K-HwHfGVvuamo/edit#) Select only ONE sketch to modify.
+
+- Complete your sketch from last week that creates and/or manipulates an image or video at the pixel level. Incororate any feedback from your presentation in class.
+
+- Be prepared next week to show your completed work.
+
+* Submit link to blog and work-in-progress sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
+
+### 📺 Watch / Read - for next week
+
+- [Do readings from the syllabus](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md)
