@@ -367,7 +367,7 @@ If you prefer to read:
 - [Week 8 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md)
 - [Week 8 Sketches for Videos](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
 - [Week 8 Class Sketches](https://editor.p5js.org/jht1493/collections/u2Fm7rGH4)
-- [Week 8 Class Slides]()
+- [Week 8 Class Slides](https://docs.google.com/presentation/d/1LQ4fxD6tPIIRarWiyvaiR-tWLwhQTAMUBCG3rmwoqqQ/edit#slide=id.g97f990d707_20_104)
 
 ### 👉 Assignment
 
