@@ -107,7 +107,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * Optional — [Problems with FFT](http://sites.music.columbia.edu/cmc/MusicAndComputers/chapter3/03_05.php)
 * Optional — [Measuring the Evolution of Contemporary Western Popular Music](https://www.nature.com/articles/srep00521): Abstract and Introduction
 
-## Week 3 — Nov 6, 2019
+## Week 3 — Nov 6, 2020
 
 ### Class Notes
 
