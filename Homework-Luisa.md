@@ -96,14 +96,14 @@ If you find yourself struggling, there are many forms of support at ITP:
 #### ASK
    * Post a question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm002_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
-## Week 10
+## Week 10: Sound I
 * RESOURCES FROM CLASS:
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md)
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1gsx49gXSECUZj74YF-yFYHqkY7730jNFej5SHKjDlAY/edit).
    - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and post it to the worksheet.
-   - Work in pairs. Due in 2 weeks. Create a 30-60s sound composition. No visuals. Just sound.
+   - Work in pairs. Due in 2 weeks. Create a 30-60s sound composition. 
       - Prepare 5-10 words to describe the piece. 
       - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
