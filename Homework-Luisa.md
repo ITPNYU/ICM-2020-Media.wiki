@@ -102,7 +102,6 @@ If you find yourself struggling, there are many forms of support at ITP:
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1gsx49gXSECUZj74YF-yFYHqkY7730jNFej5SHKjDlAY/edit).
-   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and post it to the worksheet.
    - Work in pairs. Due in 2 weeks. Create a 30-60s sound composition. 
       - Prepare 5-10 words to describe the piece. 
       - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
