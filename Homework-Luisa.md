@@ -2,8 +2,9 @@
 - [Homework Guidelines](#homework-assignments)
 - [Getting Support](#support)
 - Class Outlines and Assignments
-  - [Week 8. Pixels](#Week-8-Pixels-I)
-  - [Week 9. Pixels](#Week-9-Pixels-II)
+  - [Week 8. Pixels I](#Week-8-Pixels-I)
+  - [Week 9. Pixels II](#Week-9-Pixels-II)
+  - [Week 10. Sound I](#Week-10-Sound-I)
 
 ## Guidelines
 
@@ -94,4 +95,24 @@ If you find yourself struggling, there are many forms of support at ITP:
 
 #### ASK
    * Post a question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm002_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+## Week 10
+* RESOURCES FROM CLASS:
+   - [Sound Part 1](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md)
+
+* DO:
+   - [Complete this worksheet](https://docs.google.com/document/d/1gsx49gXSECUZj74YF-yFYHqkY7730jNFej5SHKjDlAY/edit).
+   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and post it to the worksheet.
+   - Work in pairs. Due in 2 weeks. Create a 30-60s sound composition. No visuals. Just sound.
+      - Prepare 5-10 words to describe the piece. 
+      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+* READ AND WATCH:
+   * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
+      * Is the project successful? Will it ever be successful?
+      * Did you learn anything surprising about music through the data analysis?
+   * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
+   * [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
+   * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
+   * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
 
