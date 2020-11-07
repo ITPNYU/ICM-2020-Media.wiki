@@ -112,7 +112,11 @@ If you find yourself struggling, remember that you have many forms of support th
 ### Class Notes
 
 * [Google Slides](https://docs.google.com/presentation/d/1HeeCL829QI7v1syqzaR8SbCZcZ99TDoTg9eAAV3k3Lw/edit?usp=sharing) | [Bell](https://www.dropbox.com/s/8ittuaiyi8z4r34/bell.wav?dl=0) | [Thunder](https://www.dropbox.com/s/ezzeupa4xlcdzas/thunder.wav?dl=0)
-* Class Example 1 — 
+* Class Example 1 — [Loading and playing sounds](https://editor.p5js.org/lisajamhoury/sketches/RCrl4Riou)
+* Class Example 2 — [Visualizing amplitude](https://editor.p5js.org/lisajamhoury/sketches/Fzde4oar7) 
+* Class Example 3 — [FFT Waveform with Mic](https://editor.p5js.org/lisajamhoury/sketches/COspCD4ou)
+* Class Example 4 — [FFT Waveform with Silent Thunder — Dhem version](https://editor.p5js.org/lisajamhoury/sketches/z565mypxa)
+* Class Example 5 — [FFT Analyze](https://editor.p5js.org/lisajamhoury/sketches/mpT0pABMY)
 
 ### Reference Links 
 
@@ -121,6 +125,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * [Chrome Music Labs](https://musiclab.chromeexperiments.com/Experiments) — Some inspiration
 * [freesound.org](https://freesound.org/) | [soundofpicture.com](https://www.soundofpicture.com/) — Places to get free/cheap sound 
 * [Using Soundflower to record your internal computer audio](https://www.notion.so/Record-Your-Internal-Computer-Audio-3785cdad539841b4b54505db24f6ae83)
+* ML5 [Sound Classification](https://learn.ml5js.org/#/reference/sound-classifier) | [Pitch Detection](https://learn.ml5js.org/#/reference/pitch-detection)
 
 ### Assignments
 
