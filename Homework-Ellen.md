@@ -142,7 +142,7 @@ Meeting Monday, November 9 @ 8:00PM - 10:30PM ET
 ### 👉 Assignment
 
 - Test yourself: [complete Week 10 Worksheet](https://docs.google.com/document/d/1cHE5tzgT2WZWX9oMXk1rM0X_kHISGLtWPt9PDmKPjJs/edit?usp=sharing)  - the last one!
-- The idea this week is to use sound as an integral component of your sketch. Be intentional about your sound choices.
+- The idea this week is to use the properties and data sound as integral components of your sketch. Be intentional about your sound choices.
   - OPTION 1: Create a sketch that analyzes sound and translates it into something visual. Use live or recorded audio. Use color, video, images, pixels, or whatever you fancy to represent the sound. Some ideas: imagine you are visualizing music for people who cannot hear. Can your visualization be as expressive as the music itself? Or maybe you are visualizing the differences in noise pollution in different cities? What does the sound of different cities look like? 
   - OPTION 2: Revisit a former sketch with mouse interaction and replace the mouse input with audio input such that the action is driven by sound instead. For example, if you can paint with your mouse, then can you draw with some type of audio input instead?
 - Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your sketch. Submit the post with your sketch the day before class using the homework form.
