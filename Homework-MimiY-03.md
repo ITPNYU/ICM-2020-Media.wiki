@@ -31,7 +31,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code), [Recording](Embed Link to Recording)
-   * Nick P and Zach K -- [Project Blog](https://wp.nyu.edu/spacethewhale/icm-project-2/), [SEAM](https://editor.p5js.org/NParisi/full/uJ1jCWx95), [SEAM Video](https://youtu.be/fZJGW4klRq0)
+   * Nick P and Zach K -- [Project Blog](https://wp.nyu.edu/spacethewhale/icm-project-2/), [SPEAR](https://editor.p5js.org/NParisi/full/uJ1jCWx95), [SPEAR Video](https://youtu.be/fZJGW4klRq0)
 
 
 ***
