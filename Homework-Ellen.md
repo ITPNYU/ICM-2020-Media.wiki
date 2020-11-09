@@ -7,6 +7,7 @@ Welcome to ICM Section 7's Wiki Page!
 - [Support](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-support)
 - [Week 8 Images and Video](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-8-images-and-video)
 - [Week 9 Human | Computer Vision](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-9-human--computer-vision)
+- [Week 10 Sound Analysis]()
 
 
 ## ☆ Contacting Ellen
@@ -120,7 +121,43 @@ Meeting Monday, November 2 @ 8:00PM - 10:30PM ET
   -  Each person should write a blog post documenting their work and include the following:
      - 5-10 words that describe the experience.
      - Links to other projects that serve as references, inspiration, or deal with similar ideas as the piece.
-  - Submit blog posts with the sketch the day before class using the homework form. 
+     - Submit blog posts with the sketch the day before class using the homework form. 
 
 ### 📺 Watch / Read for Next Week
 - Sound Video Tutorials: Basics and Visualizations [17.1 - 17.5, 17.8 -  7.11](https://www.youtube.com/playlist?list=PLhtCRX3uQB_OEgUWnrj3A7_xEPGKr1LTf) (~1 hr 45 min) | [Code](https://github.com/CodingTrain/website/tree/main/Tutorials/P5JS/p5.js_sound)
+
+## ☆ Week 10 Sound Analysis
+
+Meeting Monday, November 9 @ 8:00PM - 10:30PM ET
+
+### 📚 Resources
+
+- [Week 10 Curriculum Resources](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md)
+- [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
+- [p5.sound Library](https://p5js.org/reference/#/libraries/p5.sound)
+- [What Does Sound Look Like?](https://www.npr.org/2014/04/09/300563606/what-does-sound-look-like) | [1.1 What is Sound?](http://musicandcomputersbook.com/chapter1/01_01.php) | [1.2 Amplitude](http://musicandcomputersbook.com/chapter1/01_02.php) | [1.3 Frequency, Pitch and Intervals](http://musicandcomputersbook.com/chapter1/01_03.php)
+- p5 Demo Sketches
+  -  TBA
+
+### 👉 Assignment
+
+- Test yourself: [complete Week 10 Worksheet](https://docs.google.com/document/d/1cHE5tzgT2WZWX9oMXk1rM0X_kHISGLtWPt9PDmKPjJs/edit?usp=sharing)  - the last one!
+- The idea this week is to use sound as an integral component of your sketch. Be intentional about your sound choices.
+  - OPTION 1: Create a sketch that analyzes sound and translates it into something visual. Use live or recorded audio. Use color, video, images, pixels, or whatever you fancy to represent the sound. Some ideas: imagine you are visualizing music for people who cannot hear. Can your visualization be as expressive as the music itself? Or maybe you are visualizing the differences in noise pollution in different cities? What does the sound of different cities look like? 
+  - OPTION 2: Revisit a former sketch with mouse interaction and replace the mouse input with audio input such that the action is driven by sound instead. For example, if you can paint with your mouse, then can you draw with some type of audio input instead?
+- Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your sketch. Submit the post with your sketch the day before class using the homework form.
+- Audio sources: [Orchestral Sample Library](http://virtualplaying.com/virtual-playing-orchestra/) | [Another  Orchestral Sample Library](https://github.com/sgossner/VSCO-2-CE) | [Free Music Archive](https://freemusicarchive.org/) | [Freesound](https://freesound.org/) | [BBC Sound Effects](http://bbcsfx.acropolis.org.uk/) | [Sound of Picture](https://www.soundofpicture.com/) | Routing computer sound with [Blackhole](https://github.com/ExistentialAudio/BlackHole) | Record or generate your own!
+- Tools: Audio editing with [Audacity](https://www.audacityteam.org/) | Converting audio files with [media.io](https://www.media.io/)
+- Possible inspiration: [Visualizing Music with p5.js](https://therewasaguy.github.io/p5-music-viz/) | [Writing Music in Light](https://interlude.hk/writing-music-light/) | [Singing Swan Tutorial](https://bytesizecoding.com/f/singing-swan-tutorial-using-p5js-bezier-curve-and-sound?blogcategory=p5.js) | [Chrome Music Lab](https://musiclab.chromeexperiments.com/Experiments) | [Bloom: 10 Worlds app](https://www.youtube.com/watch?v=rGAUQmfV6w4) (some of these overlap with next week)
+ 
+
+### 📺 Watch / Read for Next Week
+
+- Readings
+  -  Yotam Mann, [What is Music](https://tambien.github.io/InteractiveMusic/module/what_is_music) and [Listening and Interaction](https://tambien.github.io/InteractiveMusic/module/listening)
+  - [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion)
+  - [How Generative Music Works](https://teropa.info/loop/#/title)
+- Tutorials
+  - Leaning Music sections, [Beats](https://learningmusic.ableton.com/make-beats/make-beats.html) and [Notes and Scales](https://learningmusic.ableton.com/notes-and-scales/notes-and-scales.html)
+  - Allison Parrish's tutorial, [Synthesizing and analyzing sound](https://creative-coding.decontextualize.com/synthesizing-analyzing-sound/)
+  - Videos [17.6 and 17.7](https://www.youtube.com/playlist?list=PLhtCRX3uQB_OEgUWnrj3A7_xEPGKr1LTf) (~26 min) | [Code](https://github.com/CodingTrain/website/tree/main/Tutorials/P5JS/p5.js_sound)
