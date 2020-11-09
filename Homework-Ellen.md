@@ -7,7 +7,7 @@ Welcome to ICM Section 7's Wiki Page!
 - [Support](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-support)
 - [Week 8 Images and Video](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-8-images-and-video)
 - [Week 9 Human | Computer Vision](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-9-human--computer-vision)
-- [Week 10 Sound Analysis](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-10-sound-analysis)
+- [Week 10 Sound Analysis and Visualization](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-10-sound-analysis)
 
 
 ## ☆ Contacting Ellen
@@ -126,7 +126,7 @@ Meeting Monday, November 2 @ 8:00PM - 10:30PM ET
 ### 📺 Watch / Read for Next Week
 - Sound Video Tutorials: Basics and Visualizations [17.1 - 17.5, 17.8 -  7.11](https://www.youtube.com/playlist?list=PLhtCRX3uQB_OEgUWnrj3A7_xEPGKr1LTf) (~1 hr 45 min) | [Code](https://github.com/CodingTrain/website/tree/main/Tutorials/P5JS/p5.js_sound)
 
-## ☆ Week 10 Sound Analysis
+## ☆ Week 10 Sound Analysis and Visualization
 
 Meeting Monday, November 9 @ 8:00PM - 10:30PM ET
 
