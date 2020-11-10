@@ -31,6 +31,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code), [Recording](Embed Link to Recording)
+   * Tinrey Wang & Zhaozhi Liu -- [Recording](https://youtu.be/C0r-7da7glE), [Tinrey's Blog Post](https://www.notion.so/Class-9-11-04-2020-eeb53895194b48c593238523e4a788fe)
 
 ***
 
