@@ -36,8 +36,7 @@
    * Philip C and Rebecca M - [Blog post ](https://rebeccamelman1.wixsite.com/itpblog/post/week-9-color-and-self-reflection), [Sketch ](https://editor.p5js.org/FlupC/sketches/vLWTrCerP), [Video](https://vimeo.com/477364731)
    * Shannon H and Tiange H - [Blog post ](https://wp.nyu.edu/shannonhu/icm-week9-blog/), [Sketch ](https://editor.p5js.org/shannonhu96/sketches/wVUSnmPBh), [Video](https://drive.google.com/file/d/1iV0TFET9WOwTOUskXSX8PrILphMcW8Cx/view?usp=sharing)
    * Stephanie C and Kyungah K - [Blog post](https://stephaniechenitp.com/2020/11/07/icm-week8/), [Sketch](https://editor.p5js.org/stephaniechen55/sketches/mNdcIyLPG), [Video](https://drive.google.com/file/d/1CeZWjhisnghNCzM8r22qSxRZ-V9owmUr/view?usp=sharing)
-
-  * Keunjung Bae -
+   * Keunjung Bae -
 
 ***
 
