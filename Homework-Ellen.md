@@ -135,9 +135,13 @@ Meeting Monday, November 9 @ 8:00PM - 10:30PM ET
 - [Week 10 Curriculum Resources](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md)
 - [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
 - [p5.sound Library](https://p5js.org/reference/#/libraries/p5.sound)
+- p5 Local Server (see class recording for steps) | Install [Visual Studio Code](https://code.visualstudio.com/) and Sam Lavigne's [p5.vscode extension](https://marketplace.visualstudio.com/items?itemName=samplavigne.p5-vscode) 
 - [What Does Sound Look Like?](https://www.npr.org/2014/04/09/300563606/what-does-sound-look-like) | [1.1 What is Sound?](http://musicandcomputersbook.com/chapter1/01_01.php) | [1.2 Amplitude](http://musicandcomputersbook.com/chapter1/01_02.php) | [1.3 Frequency, Pitch and Intervals](http://musicandcomputersbook.com/chapter1/01_03.php)
 - p5 Demo Sketches
-  -  TBA
+  - p5.SoundFile [Sound File Basics](https://editor.p5js.org/enickles/sketches/W2TH5dt2O) | [Balls + Sounds](https://editor.p5js.org/enickles/sketches/O0l-zp4ox)
+  - p5.AudioIn [Mic](https://editor.p5js.org/enickles/sketches/DM49-3sbM)
+  - p5.Amplitude [Sound Files + Mic](https://editor.p5js.org/enickles/sketches/x84dvHTA_)
+  - p5.FFT [Waveform](https://editor.p5js.org/enickles/sketches/4Ww9RcxSw) | [Analyze](https://editor.p5js.org/enickles/sketches/6gL4VSnTH)
 
 ### 👉 Assignment
 
