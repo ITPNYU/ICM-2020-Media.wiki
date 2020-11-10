@@ -1,6 +1,15 @@
 ## Week 10
 * RESOURCES FROM CLASS:
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md)
+   - [p5.SoundFile](https://editor.p5js.org/icm4.0/sketches/8WJe40eTh)
+   - [Mic p5.FFT()](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG)
+   - [Interactive p5.Oscillator()](https://editor.p5js.org/icm4.0/sketches/cc1d9pqXA)
+   - Video / Listening Examples
+      - [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM)
+      - [Space Odyssey 2001](https://www.youtube.com/watch?v=e-QFj59PON4)
+      - [Weightlifting](https://www.youtube.com/watch?v=8S4R8km54hs&feature=youtu.be&t=15&ab_channel=Olympic)
+      - [O mio caro babbino](https://www.youtube.com/watch?v=RxZSP1Dc78Q&feature=youtu.be&t=50)
+
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1exJ9gc73S3iAwdcitGL-BEYGaXdV1iLpd629E2-dZ58/edit?usp=sharing).
