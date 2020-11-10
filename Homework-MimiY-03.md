@@ -34,6 +34,7 @@
    * Nick P and Zach K -- [Project Blog](https://wp.nyu.edu/spacethewhale/icm-project-2/), [SPEAR](https://editor.p5js.org/NParisi/full/uJ1jCWx95), [SPEAR Video](https://youtu.be/fZJGW4klRq0)
    * Qiuyu Guo -- [Project Blog](https://www.qiuyuu.com/post/icm-week-9), [P5](https://editor.p5js.org/qguo1/sketches/uXoRyvRnj), [Video](https://www.qiuyuu.com/post/icm-week-9)
    * Philip C and Rebecca M - [Blog post ](https://rebeccamelman1.wixsite.com/itpblog/post/week-9-color-and-self-reflection), [Sketch ](https://editor.p5js.org/FlupC/sketches/vLWTrCerP), [Video](https://vimeo.com/477364731)
+   * Shannon H and Tiange H - [Blog post ](https://wp.nyu.edu/shannonhu/icm-week9-blog/), [Sketch ](https://editor.p5js.org/shannonhu96/sketches/wVUSnmPBh), [Video](https://drive.google.com/file/d/1iV0TFET9WOwTOUskXSX8PrILphMcW8Cx/view?usp=sharing)
  
 
 ***
