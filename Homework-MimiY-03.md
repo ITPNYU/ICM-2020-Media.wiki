@@ -38,6 +38,8 @@
    * Stephanie C and Kyungah K - [Blog post](https://stephaniechenitp.com/2020/11/07/icm-week8/), [Sketch](https://editor.p5js.org/stephaniechen55/sketches/mNdcIyLPG), [Video](https://drive.google.com/file/d/1CeZWjhisnghNCzM8r22qSxRZ-V9owmUr/view?usp=sharing)
    * Keunjung Bae -
    * Esther & Marcel -- [Blog](https://www.marcelwang.site/icm-w9/),[Sketch](https://editor.p5js.org/MarcelWang/full/d_ijfQwxFs), [Video](https://www.youtube.com/watch?v=vXREvzFWtG8)
+   * Michael Z and Charlin W - [Blog post](https://www.michaelzhou.news/icm/w9-pixel-project), [Sliding Pixel](https://editor.p5js.org/MichaelZ/present/q-gDDo6bC), [Video](https://youtu.be/Nbj2-BevyPY), [Video-V2](https://youtu.be/ZWfw4XEYJX4)
+
 
 ***
 
