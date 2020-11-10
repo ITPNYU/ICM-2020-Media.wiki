@@ -40,6 +40,7 @@
    * Esther & Marcel -- [Blog](https://www.marcelwang.site/icm-w9/),[Sketch](https://editor.p5js.org/MarcelWang/full/d_ijfQwxFs), [Video](https://www.youtube.com/watch?v=vXREvzFWtG8)
    * Michael Z and Charlin W - [Blog post](https://www.michaelzhou.news/icm/w9-pixel-project), [Sliding Pixel](https://editor.p5js.org/MichaelZ/present/q-gDDo6bC), [Video](https://youtu.be/Nbj2-BevyPY)
    * Sihan Zhang & Jingyuan Li- [Blog](https://www.jingyuan-lee.com/intro-to-comp-media), [Rainy Window](https://editor.p5js.org/SihanZhang/sketches/0N-qTkzN4), [Video](https://youtu.be/mUNrk4wkBaQ)
+   * Rachel & Jung & Casta - [Blog](https://docs.google.com/document/d/1HZ4VXN5ovIVWs3jToofZWL1CrCAYhQEkgQK2pzxRZ3Y/edit), [Sketch](https://editor.p5js.org/CastaZ/sketches/vfBGxU_St), [Video]
 
 
 ***
