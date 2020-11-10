@@ -39,7 +39,7 @@
    * Keunjung Bae - [Blog post](http://www.keunjungbae.com/2020/11/10/icm-week-08/), [Sketch](https://editor.p5js.org/kjbae0101/sketches/zjVil5KNh), [Video](https://drive.google.com/file/d/1D3C3dyEJH2Fe5f3kzFnzuah8qh9KZLH_/view)
    * Esther & Marcel -- [Blog](https://www.marcelwang.site/icm-w9/),[Sketch](https://editor.p5js.org/MarcelWang/full/d_ijfQwxFs), [Video](https://www.youtube.com/watch?v=vXREvzFWtG8)
    * Michael Z and Charlin W - [Blog post](https://www.michaelzhou.news/icm/w9-pixel-project), [Sliding Pixel](https://editor.p5js.org/MichaelZ/present/q-gDDo6bC), [Video](https://youtu.be/Nbj2-BevyPY)
-   * Sihan Zhang & Jingyuan Li- [Rainy Window](https://editor.p5js.org/SihanZhang/sketches/0N-qTkzN4), [Video](https://youtu.be/PPL71EOGTjo)
+   * Sihan Zhang & Jingyuan Li- [Rainy Window](https://editor.p5js.org/SihanZhang/sketches/0N-qTkzN4), [Video](https://youtu.be/6GJoDoPBYLk)
 
 
 ***
