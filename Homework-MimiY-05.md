@@ -35,7 +35,7 @@
    * Jeeyoon Hyun & Entung Liu -- [Recording](https://youtu.be/nYQzzocKY0I), [EN TUNG's Blog Post](https://mini84928.wixsite.com/mysite/post/the-cubes-icm-w10), [Jeeyoon's Blog Post](TBD) 
    * Wasif & Anh - [Sketch](https://editor.p5js.org/MA2596/sketches/OMdQqH9f_) | [Blog Post](https://www.notion.so/9-wasif-anh-a-maze-me-f7a1f428bc0240ca91b92a43e0a64354)
    * David Leyva, Nick Boss, and Todd Whitney -- [David's Blog](https://wp.nyu.edu/davidaleyva/week-9/), [Week 9 Sketch](https://editor.p5js.org/David9297/sketches/A4Zz3NP6Y), [Recording](https://youtu.be/SRVeiTzE57s)
-   * Morgan Chen and Lilo Primo -- [Lilo's blog](https://lirazpprimo.wixsite.com/lilosblog/post/week-9-optical-illusion)[Morgan's blog](https://chenmdesign.com/itpblog/?p=301)[Sketch](https://editor.p5js.org/princemorgan/sketches/2XbuCVIUd)[Embed link](<iframe src="https://editor.p5js.org/princemorgan/embed/2XbuCVIUd"></iframe>)
+   * Morgan Chen and Lilo Primo -- [Lilo's blog](https://lirazpprimo.wixsite.com/lilosblog/post/week-9-optical-illusion), [Morgan's blog](https://chenmdesign.com/itpblog/?p=301), [Sketch](https://editor.p5js.org/princemorgan/sketches/2XbuCVIUd), [Embed link](<iframe src="https://editor.p5js.org/princemorgan/embed/2XbuCVIUd"></iframe>)
 ***
 
 ## Week 8
