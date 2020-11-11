@@ -32,7 +32,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code), [Recording](Embed Link to Recording)
    * Tinrey Wang & Zhaozhi Liu -- [Recording](https://youtu.be/C0r-7da7glE), [Tinrey's Blog Post](https://www.notion.so/Class-9-11-04-2020-eeb53895194b48c593238523e4a788fe),[zhaozhi's Blog](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-9/)
-   * Jeeyoon Hyun & Entung Liu -- [Recording](https://youtu.be/nYQzzocKY0I), [EN TUNG's Blog Post](https://mini84928.wixsite.com/mysite/post/the-cubes-icm-w10), [Jeeyoon's Blog Post](TBD) 
+   * Jeeyoon Hyun & Entung Liu -- [Recording](https://youtu.be/nYQzzocKY0I), [EN TUNG's Blog Post](https://mini84928.wixsite.com/mysite/post/the-cubes-icm-w10), [Jeeyoon's Blog Post](https://blog.jeeyoonhyun.com/blog/2020/11/week-9-cube-mirrors/) 
    * Wasif & Anh - [Sketch](https://editor.p5js.org/MA2596/sketches/OMdQqH9f_) | [Blog Post](https://www.notion.so/9-wasif-anh-a-maze-me-f7a1f428bc0240ca91b92a43e0a64354)
    * David Leyva, Nick Boss, and Todd Whitney -- [David's Blog](https://wp.nyu.edu/davidaleyva/week-9/), [Week 9 Sketch](https://editor.p5js.org/David9297/sketches/A4Zz3NP6Y), [Recording](https://youtu.be/SRVeiTzE57s)
    * Morgan Chen and Lilo Primo -- [Lilo's blog](https://lirazpprimo.wixsite.com/lilosblog/post/week-9-optical-illusion), [Morgan's blog](https://chenmdesign.com/itpblog/?p=301), [Sketch](https://editor.p5js.org/princemorgan/sketches/2XbuCVIUd), [Recording ](https://www.youtube.com/watch?v=QTMKd39Zscg&feature=emb_title)
