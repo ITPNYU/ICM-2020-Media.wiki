@@ -414,14 +414,34 @@ If you prefer to read:
 ### 📚 Resources
 
 - [Week 10 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md)
-- [Week 10 Class Sketches](https://editor.p5js.org/jht1493/collections/VASEcFNAa)
+
+- [Week 10 Class Sketches](https://editor.p5js.org/jht1493/collections/VASEcFNAa)  
+  -- Note: there are issues for sketch [17.1: playMode](https://editor.p5js.org/jht1493/sketches/gA4F96LOA)
+
 - [Week 10 Class Slides](https://docs.google.com/presentation/d/1VOTJNxPrajPr6Yu8OI0PGlIKR7HWofncAY8bhH_Z-cg/)
+
+### Reference Links
+
+- [Music and Computers: What is Sound?](http://sites.music.columbia.edu/cmc/MusicAndComputers/chapter1/01_01.php)
+
+- [Smarter Everyday: What is the fourier series](https://www.youtube.com/watch?v=ds0cmAV-Yek) — The concept explained in this video is the same concept that is used to create sound waves in FFT.
+
+- [Chrome Music Labs](https://musiclab.chromeexperiments.com/Experiments) — Some inspiration
+
+- Places to get sound samples  
+  [freesound.org](https://freesound.org/)  
+  [soundofpicture.com](https://www.soundofpicture.com/)  
+  [youraccompanist.com](https://www.youraccompanist.com/free-scales-and-warm-ups/reference-scales)  
+  [vocalnebula.com](https://www.vocalnebula.com/vocal-scales-for-singing-scales#scales-download)
 
 ### 👉 Assignment
 
 - [Complete this worksheet](https://docs.google.com/document/d/1-tY61BLnSmC85tOQNsLHL3qsvLUFSX4VR_YTprDfrMY/edit#) Select ONE sketch to modify - more than one if you feel adventurous.
 
-- Create a sketch that analyzes sound and translates it into something visual. Use live or recorded audio. Use color, video, images, pixels, shapes, etc. to represent the sound. Prepare the sketch to run full screen by making all positioning relative to the size of the canvas - see example [2:2 Tri-Color ui](https://editor.p5js.org/jht1493/sketches/1cz7yYcFM).
+- Create a sketch that analyzes sound and translates it into something visual. Use live or recorded audio. Use color, video, images, pixels, shapes, etc. to represent the sound
+- Prepare the sketch to run full screen by making all positioning relative to the size of the canvas - see example [2:2 Tri-Color ui](https://editor.p5js.org/jht1493/sketches/1cz7yYcFM).
+- You have two weeks to work on this sketch. Be prepared next week to show your work-in-progress, present any issues or problems, and get feedback.
+- You may work in pairs.
 
 * Submit link to blog and sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
 
