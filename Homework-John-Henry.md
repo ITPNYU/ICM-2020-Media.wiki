@@ -19,6 +19,7 @@ ICM-Media begins on week 8.
 
 - [Week 8 Images and Pixels](#-week-8-images-and-pixels)
 - [Week 9 Pixels and Color](#-week-9-pixels-and-color)
+- [Week 10 Sound Analysis](#-week-10-sound-analysis)
 
 ---
 
@@ -407,3 +408,23 @@ If you prefer to read:
 ### 📺 Watch / Read - for next week
 
 - [Do readings from the syllabus](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md)
+
+## ☆ Week 10 Sound Analysis
+
+### 📚 Resources
+
+- [Week 10 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md)
+- [Week 10 Class Sketches](https://editor.p5js.org/jht1493/collections/VASEcFNAa)
+- [Week 10 Class Slides](https://docs.google.com/presentation/d/1VOTJNxPrajPr6Yu8OI0PGlIKR7HWofncAY8bhH_Z-cg/)
+
+### 👉 Assignment
+
+- [Complete this worksheet](https://docs.google.com/document/d/1-tY61BLnSmC85tOQNsLHL3qsvLUFSX4VR_YTprDfrMY/edit#) Select ONE sketch to modify - more than one if you feel adventurous.
+
+- Create a sketch that analyzes sound and translates it into something visual. Use live or recorded audio. Use color, video, images, pixels, shapes, etc. to represent the sound. Prepare the sketch to run full screen by making all positioning relative to the size of the canvas - see example [2:2 Tri-Color ui](https://editor.p5js.org/jht1493/sketches/1cz7yYcFM).
+
+* Submit link to blog and sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
+
+### 📺 Watch / Read - for next week
+
+- [Do readings from the syllabus](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
