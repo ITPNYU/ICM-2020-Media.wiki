@@ -166,10 +166,12 @@ If you find yourself struggling, remember that you have many forms of support th
 ### Class Notes
 
 * [Google Slides](https://docs.google.com/presentation/d/1IjJtqQiZEGrkubJw_lwbotlQmNsoAIQtAPMsKcpQlTM/edit?usp=sharing) 
-* Class Example 1 — 
+* Class Example 1 — [Single oscillator with mouse](https://editor.p5js.org/lisajamhoury/sketches/OtX8GI4IV)
+* Class Example 2 — [Three oscillators with posenet](https://editor.p5js.org/lisajamhoury/sketches/EfyTDB5Hh)
 
 ### Reference Links 
 
+#### Tools/Examples
 * [Record and Loop Sketch](https://editor.p5js.org/icm4.0/sketches/8-VXVgaJO)
 * [Teachable Machine Sound Ex](https://www.youtube.com/watch?v=TOrVsLklltM&list=PLRqwX-V7Uu6aJwX0rFP-7ccA6ivsPDsK5&index=3)
 * [Magenta](https://magenta.tensorflow.org/)
@@ -177,7 +179,13 @@ If you find yourself struggling, remember that you have many forms of support th
 * [Tone.js in p5.js](https://github.com/Tonejs/Tone.js/wiki/p5.Tone)
 * [Music Examples from Yotam Mann](https://tambien.github.io/InteractiveMusic/module/examples)
 * [Controlling Frequency and Pitch](https://teropa.info/blog/2016/08/10/frequency-and-pitch.html)
+* ml5 models: [Posenet](https://learn.ml5js.org/#/reference/posenet) | [Handpose](https://learn.ml5js.org/#/reference/handpose) | [Facemesh](https://learn.ml5js.org/#/reference/facemesh)
 * [Kinectron](https://kinectron.github.io/) 
+
+#### Debugger
+* [MDN Debugger Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger)
+* [Get Started with Debugging JavaScript in Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/javascript)
+* [Debugging in Chrome](https://javascript.info/debugging-chrome)
 
 ### Assignments
 
