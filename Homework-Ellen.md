@@ -142,6 +142,7 @@ Meeting Monday, November 9 @ 8:00PM - 10:30PM ET
   - p5.AudioIn [Mic](https://editor.p5js.org/enickles/sketches/DM49-3sbM)
   - p5.Amplitude [Sound Files + Mic](https://editor.p5js.org/enickles/sketches/x84dvHTA_)
   - p5.FFT [Waveform](https://editor.p5js.org/enickles/sketches/4Ww9RcxSw) | [Analyze](https://editor.p5js.org/enickles/sketches/6gL4VSnTH)
+  - [Zoom Background with Sound Samples](https://editor.p5js.org/enickles/sketches/RX3uPvxlc)
 
 ### 👉 Assignment
 
