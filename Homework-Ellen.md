@@ -8,6 +8,7 @@ Welcome to ICM Section 7's Wiki Page!
 - [Week 8 Images and Video](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-8-images-and-video)
 - [Week 9 Human | Computer Vision](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-9-human--computer-vision)
 - [Week 10 Sound Analysis and Visualization](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-10-sound-analysis-and-visualization)
+- [Week 11 Sound Synthesis]()
 
 
 ## ☆ Contacting Ellen
@@ -142,7 +143,7 @@ Meeting Monday, November 9 @ 8:00PM - 10:30PM ET
   - p5.AudioIn [Mic](https://editor.p5js.org/enickles/sketches/DM49-3sbM)
   - p5.Amplitude [Sound Files + Mic](https://editor.p5js.org/enickles/sketches/x84dvHTA_)
   - p5.FFT [Waveform](https://editor.p5js.org/enickles/sketches/4Ww9RcxSw) | [Analyze](https://editor.p5js.org/enickles/sketches/6gL4VSnTH)
-  - [Zoom Background with Sound Samples](https://editor.p5js.org/enickles/sketches/RX3uPvxlc)
+  - ["Zoom Background" with Sound Samples](https://editor.p5js.org/enickles/sketches/RX3uPvxlc)
 
 ### 👉 Assignment
 
@@ -166,3 +167,63 @@ Meeting Monday, November 9 @ 8:00PM - 10:30PM ET
   - Leaning Music sections, [Beats](https://learningmusic.ableton.com/make-beats/make-beats.html) and [Notes and Scales](https://learningmusic.ableton.com/notes-and-scales/notes-and-scales.html)
   - Allison Parrish's tutorial, [Synthesizing and analyzing sound](https://creative-coding.decontextualize.com/synthesizing-analyzing-sound/)
   - Videos [17.6 and 17.7](https://www.youtube.com/playlist?list=PLhtCRX3uQB_OEgUWnrj3A7_xEPGKr1LTf) (~26 min) | [Code](https://github.com/CodingTrain/website/tree/main/Tutorials/P5JS/p5.js_sound)
+
+## ☆ Week 11 Sound Synthesis
+
+Meeting Monday, November 16 @ 8:00PM - 10:30PM ET
+
+### 📚 Resources
+
+- [Week 11 Curriculum Resources](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/04_sound.md)
+- [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
+-  References: [Sound by R. Luke DuBois and Wilm Thoben](https://processing.org/tutorials/sound/) | [Musical Scales of the World](https://www.amazon.com/Musical-Scales-World-Michael-Hewitt-ebook-dp-B00B770AQE/dp/B00B770AQE/ref=mt_other?_encoding=UTF8&me=&qid=) | [Just Intonation Explained: How Fractions Denote Pitches](https://www.kylegann.com/tuning.html) | [Diatonic Scales](https://www.pianoscales.org/diatonic.html) | [Table of Note Frequencies](https://pages.mtu.edu/~suits/notefreqs.html) | [What is a Sine Wave? (scroll down)](https://teropa.info/blog/2016/08/04/sine-waves.html) | [Controlling Frequency and Pitch](https://teropa.info/blog/2016/08/10/frequency-and-pitch.html) | [ADSR Video Infographic](https://blog.landr.com/adsr-envelopes-infographic/) | [Interactive Multi Music Tool: Scale Lab](https://imaginary.github.io/ScaleLab/)
+- p5 Demos, Making Notes 
+  - yourSoundFile.rate(), note ratios [Pitch Slider](https://editor.p5js.org/enickles/sketches/0D6LVZuNO) | [TBA - Note Ratios Columns]
+  - p5.Oscillator, note frequencies [TBA - Sine Wave Oscillator]() | [Different Wave Types](https://editor.p5js.org/enickles/sketches/46kGZMRKM) | [TBA - Note Frequencies Columns]()
+  - p5.Oscillator, note ratios [Melody using Random](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB) | [Diatonic Melody](https://editor.p5js.org/icm4.0/sketches/mpq_6qLVe) | [Random Diatonic Chords](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM) 
+- p5 Demos,  Sound Effects 
+  - p5.Envelope (ADSR) [TBA -  Shape an Oscillator Wave]() | [TBA - Shape a Sound Sample](https://editor.p5js.org/enickles/sketches/f2ROdNKXG) | ["Zoom Background"](https://editor.p5js.org/enickles/sketches/xKT9HfBDP)
+  - p5 Effects [p5.Delay](https://editor.p5js.org/enickles/sketches/9ZPgG_lr5) | [p5.Reverb](https://editor.p5js.org/enickles/sketches/O3BmSl6Zm) | [p5.Distortion](https://editor.p5js.org/enickles/sketches/KHcDAExYk) | [p5.Filter](https://editor.p5js.org/enickles/sketches/5uGLo3DSS)
+- p5 Demos, Timing and Patterns 
+  - frameCount and Modulo [TBA -  MIDI Sequencer]() | [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy) | [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V) | [Shifting Syncopation Drum](https://editor.p5js.org/icm4.0/sketches/elIT5rHVV)
+  - p5.SoundLoop [TBA  - Random Sample Sequencer]() | [Polyrhythm Sequencer](https://editor.p5js.org/enickles/sketches/SPoE-xaBG)
+- p5 Demos, Other examples [Record and Loop](https://editor.p5js.org/cassie/sketches/sPljTnaPI) | [Granular Synthesis](https://editor.p5js.org/enickles/sketches/PoH3QwsI_) | [Geometry as Rhythm](https://editor.p5js.org/icm4.0/sketches/uryD8XmJD) ([related video](https://www.youtube.com/watch?v=MwKtgDNyGYk))
+- Projects: [Patatap](https://patatap.com/) | [Typatone](https://typatone.com/) | [jazz.computer](http://jazz.computer/) | [Plink by DinahMoe](http://dinahmoelabs.com/_plink/) | [Troupe-like in p5.js by Cassie Tarakajian](https://editor.p5js.org/cassie/sketches/YZHxZ9ffl) based on [Troupe by Brian Eno](https://www.youtube.com/watch?v=HI1raqxrUdk) | [Chrome Music Lab](https://musiclab.chromeexperiments.com/Experiments) | [Wintergatan Marble Machine](https://www.youtube.com/watch?v=IvUU8joBb1Q) | PoseNet-related [Sidewalk Orchestra by Cristobal Valenzuela](https://www.youtube.com/watch?v=Sz0IXDZDiWc) + [Code Music by Tero Parviainen](https://codepen.io/teropa/full/QxLrMp) + [Body Beat by Vibert Thio](https://vibertthio.com/body-rhythm/) + [Semi-Conductor](https://semiconductor.withgoogle.com/)
+
+
+### 👉 Assignment
+
+- Need to relieve some stress? Play with the projects above 🙂
+- Prepare a proposal for your final project. 
+
+### 🎨 Final Projects
+Final projects are a creative idea inspired by the concepts in this class and an opportunity to push your abilities to produce something that utilizes what you have learned. As written on the syllabus, final projects comprise 20% of your grade. There is no requirement to use a particular aspect of programming. Focus on an idea that excites you and choose the best tools to help you realize it. 
+
+Considerations:
+  - Final projects can expand on sketches you created earlier this semester or you can choose to explore a new idea.
+  - They can be collaborations with anyone in any class. 
+  - They can integrate into larger projects from other classes.
+  - Keeping things simple and small in scope is a plus. If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.
+  - Also think about making a final project for a small audience (such as our class) or for a single person like a family member, friend, or yourself as a way to focus your idea and design process.
+
+Timeline for the remainder of the semester: 
+  - Week 12: Proposals (next week)
+  - Week 13: User Testing
+  - Week 14: Presentations & Documentation
+
+For next week:
+  - Collect some notes, such as: 
+    - **Inspirations**: How did you become interested in this idea? quotes, photographs, products, projects, people, music, political events, social ills
+    - **Source material**: drawings, images, videos, sounds, text
+    - **Code**: your own sketches and/or other people's sketches
+    - **Ideas for title** (and maybe 1-sentence description?)
+    - **Context**: What is the story? Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
+    - **Questions for your classmates**: What are you unsure of, conceptually and technically?
+  - Plan to present your idea in 2 minutes next week. [Add a slide to this document](https://docs.google.com/presentation/d/1JyxdJ9LdzFID01kz5Ja89RG0TPW3mcNgTNKOp71487s/edit#slide=id.ga15cf0c276_0_3) with your name and some keywords, images, or embed video, etc to illustrate what’s in your head.
+  - Document all of your thoughts, questions, and resources in a blog post, and submit it the day before class using the homework form. Collaborating with others is wonderful, but everyone still needs to submit documentation of their work.
+
+
+### 📺 Watch / Read for Next Week
+
+- Allison Parrish's tutorial, [Text and Type](https://creative-coding.decontextualize.com/text-and-type/)
+- Browse these examples and tutorials for [Text](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md) and [Data](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/06_data.md). We'll cover a couple topics, but you might want to go further with the material posted here. 
