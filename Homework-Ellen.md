@@ -194,7 +194,7 @@ Meeting Monday, November 16 @ 8:00PM - 10:30PM ET
 ### 👉 Assignment
 
 - Need to relieve some stress? Play with the projects above 🙂
-- Prepare a proposal for your final project. 
+- Prepare a proposal for your final project (details below). 
 
 ### 🎨 Final Projects
 Final projects are a creative idea inspired by the concepts in this class and an opportunity to push your abilities to produce something that utilizes what you have learned. As written on the syllabus, final projects comprise 20% of your grade. There is no requirement to use a particular aspect of programming. Focus on an idea that excites you and choose the best tools to help you realize it. 
