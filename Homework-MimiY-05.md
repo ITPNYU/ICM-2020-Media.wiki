@@ -1,3 +1,39 @@
+## Week 11
+* RESOURCES FROM CLASS:
+   - [Sound Part 2](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/04_sound.md)
+   - [Miro](https://miro.com/app/board/o9J_le8I4TM=/)
+   - Code Examples:
+      - [Melody Maker](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB) | [noise()](https://p5js.org/reference/#/p5/noise) | [noise() tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)
+      - [Harmony Maker](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
+      - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
+      - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
+      - [Shifting pitch using playback rate](https://editor.p5js.org/icm4.0/sketches/mwnxfxQe5w)
+      - [Record and Loop Mic Samples](https://editor.p5js.org/icm4.0/sketches/8-VXVgaJO)
+   - Listening Examples
+      - [Mannish Boy by Muddy Waters](https://www.youtube.com/watch?v=bSfqNEvykv0&ab_channel=MUDDYWATERSVEVO)
+      - [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk&ab_channel=PDXPercussionGroup)
+      - [Les Percussions de Kouroussa](https://www.youtube.com/watch?v=BdBRuHuUhJo&ab_channel=LesPercussionsdeKouroussa)
+
+* DO:
+   - Work in pairs. Due next week. Create a 30-60s sound composition. No visuals. Just sound. Record your final output.
+      - Prepare 5-10 words to describe the piece. Listen to what you've made. Adjust your words. 
+      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+   - Random Ideas
+      - Record bits of spoken word and loop them to create music. See [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
+      - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
+      - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
+      - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.    
+
+* READ AND WATCH:
+   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md#tutorials)
+
+#### ASK
+   * Post a question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm005_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code), [Recording](Embed Link to Recording)
+***
+
 ## Week 10
 * RESOURCES FROM CLASS:
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md)
