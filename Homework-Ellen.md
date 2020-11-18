@@ -226,4 +226,4 @@ For next week:
 ### 📺 Watch / Read for Next Week
 
 - Allison Parrish's tutorial, [Text and Type](https://creative-coding.decontextualize.com/text-and-type/)
-- Browse these examples and tutorials for [Text](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md) and [Data](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/06_data.md). We'll cover a couple topics, but you might want to go further with the material posted here. 
+- Review these examples and tutorials for [Text](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md) and [Data](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/06_data.md). We'll cover a couple topics, but you might want to go further with the material posted here. 
