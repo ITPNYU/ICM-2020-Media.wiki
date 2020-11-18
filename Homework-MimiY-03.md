@@ -1,5 +1,3 @@
-***
-
 ## Week 11
 * RESOURCES FROM CLASS:
    - [Sound Part 2](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/04_sound.md)
@@ -27,7 +25,7 @@
       - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.    
 
 * READ AND WATCH:
-   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md#tutorials)
+   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md#tutorials)
 
 #### ASK
    * Post a question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
