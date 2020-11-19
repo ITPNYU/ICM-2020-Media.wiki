@@ -149,7 +149,7 @@
 
 ## Week 12
 * RESOURCES FROM CLASS:
-   - [Text](https://github.com/ITPNYU/ICM-20120-Media/blob/master/weeks/05_text.md)
+   - [Text](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md)
    - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
    - [Regular Expression Builder](https://regexr.com/)
 
