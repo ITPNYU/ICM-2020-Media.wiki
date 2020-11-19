@@ -229,7 +229,7 @@ If you find yourself struggling, remember that you have many forms of support th
 
 ### Assignments — Due in Two Weeks! [No class next week](https://media.giphy.com/media/QC1TssrPbkD2menNfz/giphy.gif).
 
-* [Complete this worksheet]() 
+* [Complete this worksheet](https://docs.google.com/document/d/1dmhU9a_dhX4irOmLx759o58DQezbAzevIYwqeC-KULk/edit?usp=sharing) 
 * Everyone must do the worksheet, then you can choose between two options: 
 * Option 1: Create a sketch that manipulates text in some way. Visualize it. Generate it. Reorder it. The options are boundless! No matter what you do, be intentional about your text source and explain your rationale in your blog documentation. 
 * Option 2: Begin work on your final project. You can continue work on a previous project, or start something new. It does not need to involve text. You DO need to show significant project/code development in your documentation for week 6. 
