@@ -6,6 +6,7 @@
   - [Week 9. Pixels II](#Week-9-Pixels-II)
   - [Week 10. Sound I](#Week-10-Sound-I)
   - [Week 11. Sound II](#Week-11-Sound-II)
+  - [Week 12. Text](#Week-12-Text) 
 
 ## Guidelines
 
@@ -129,4 +130,23 @@ If you find yourself struggling, there are many forms of support at ITP:
       - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
       - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
       - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.  
+
+## Week 12. Text
+* RESOURCES FROM CLASS:
+   - [Text](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md)
+   - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+   - [Regular Expression Builder](https://regexr.com/)
+
+* READ AND WATCH:
+   - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
+      * How do we test understanding in humans?
+   - Watch [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
+
+* ADDITIONAL RESOURCES
+   * [Comparative word frequency analysis to find unique keywords.](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md#going-further)
+   * [Tutorials on how to get data from web services.](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md#data-apis-and-json)
+
+* DO:
+   - [Complete this Worksheet](https://docs.google.com/document/d/1LDLv8LXQfkdoGyX1sLk9uMvosu5bmOPOKFJXpVyVMK0/edit)
+   - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
 
