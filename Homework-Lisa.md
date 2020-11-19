@@ -201,3 +201,50 @@ If you find yourself struggling, remember that you have many forms of support th
 * [Text and Type by Allison Parrish](https://creative-coding.decontextualize.com/text-and-type/)
 * [Introduction to RiTaJS by Allison Parrish](https://creative-coding.decontextualize.com/intro-to-ritajs/)
 * Tutorials, Code and Going Further from [Week 5 Text Syllabus](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md#tutorials)
+
+## Week 5 — Nov 20, 2020
+
+### Class Notes
+
+* [Google Slides]() | [Obama State of the Union Addresses](http://www.gutenberg.org/cache/epub/50950/pg50950.txt) | [RiTa Library](https://cdnjs.com/libraries/rita) 
+* Class Example 1 — 
+
+### Class References 
+
+* [RiTa Reference](https://rednoise.org/rita/reference/index.php) | [Coding Train RiTa tutorial](https://www.youtube.com/watch?v=lIPEvh8HbGQ) | [Introduction to RiTaJS by Allison Parrish](https://creative-coding.decontextualize.com/intro-to-ritajs/)
+* [Darius Kazemi Sorting Bot](http://tinysubversions.com/notes/sorting-bot/) 
+* [ml5 Word2Vec](https://learn.ml5js.org/docs/#/reference/word2vec) | [ml5 CharRNN](https://learn.ml5js.org/docs/#/reference/charrnn)
+* [Gutenberg.org](https://www.gutenberg.org/) | Free to use texts here
+* [League of Moveable Type](https://www.theleagueofmoveabletype.com/) | Open source fonts
+* [Google Fonts](https://fonts.google.com/) | Free to use fonts here
+* Other references from class are in the [Google Slides](https://docs.google.com/presentation/d/1Kkw4MZnGqJmrY6aJxuQUZOt5x8DhFJ1xharYtTIU_5A/edit?usp=sharing)
+
+### Final Project — Choose Your Own Adventure
+
+* Final projects are due in three weeks, on December 11.
+* You can choose to EITHER continue working on smaller one-off topical assignments for the next two classes OR do one larger final project over the next two classes. 
+* For the final presentation you will EITHER present your one-week data assignment OR a project of your choosing that you have worked on for the upcoming two class assignments.
+* If you choose to work on a final project of your choosing, you still must submit documentation of your progress for our next class on Dec 4. Show me you wrote some code or did some other significant project development please :)   
+* If you'd like to work with a partner on your final project, please email me (lisa.jamhoury@nyu.edu) to let me know before our next class on Dec 4. Partner work is great, but you both still need to submit documentation of your work.
+
+### Assignments — Due in Two Weeks! [No class next week](https://media.giphy.com/media/QC1TssrPbkD2menNfz/giphy.gif).
+
+* [Complete this worksheet]() 
+* Everyone must do the worksheet, then you can choose between two options: 
+* Option 1: Create a sketch that manipulates text in some way. Visualize it. Generate it. Reorder it. The options are boundless! No matter what you do, be intentional about your text source and explain your rationale in your blog documentation. 
+* Option 2: Begin work on your final project. You can continue work on a previous project, or start something new. It does not need to involve text. You DO need to show significant project/code development in your documentation for week 6. 
+* Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your sketch. 
+* Add sketch, documentation and a question to [the homework form](https://forms.gle/hrDHHDMpoDFgUZZ27) the evening before class. 
+
+### Read / Watch for Next Class 
+
+#### Readings / Watchings
+* [Eyeo 2013 Stefanie Posavec](https://vimeo.com/72246588)
+* [Art and the API, Jer Thorp](http://blog.blprnt.com/blog/blprnt/art-and-the-api)
+* [Machine Bias, ProPublica](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)
+* [The End of Theory](https://www.wired.com/2008/06/pb-theory/) 
+* [What Information is "Personally Identifiable"?](https://www.eff.org/deeplinks/2009/09/what-information-personally-identifiable)
+
+#### Tutorials 
+* Watch Week 6 videos under "[Data, APIs, and JSON](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/06_data.md#data-apis-and-json)" and "[Loading Data and Callbacks](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/06_data.md#loading-data-and-callbacks)"
+* Optional: "[Specific API Examples](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/06_data.md#specific-api-examples)"
