@@ -464,7 +464,19 @@ If you prefer to read:
 
 - [Week 11 Class Slides](https://docs.google.com/presentation/d/1kO2c0BoQYe9fEE8YR5kiU0Lcvb1c2Lb1_d1FzQS1bho/edit)
 
-### Reference Links
+### Demos
+
+- p5 Demos, Making Notes
+  - yourSoundFile.rate(), note ratios [Pitch Slider](https://editor.p5js.org/enickles/sketches/0D6LVZuNO) | [Note Ratios Columns](https://editor.p5js.org/enickles/sketches/q9SApkFNY)
+  - p5.Oscillator, note frequencies [Sine Wave Oscillator](https://editor.p5js.org/enickles/sketches/7hcNuug8n) | [Different Wave Types](https://editor.p5js.org/enickles/sketches/46kGZMRKM) | [Note Frequencies Columns](https://editor.p5js.org/enickles/sketches/0vFwCWvAX)
+  - p5.Oscillator, note ratios [Melody using Random](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB) | [Diatonic Melody](https://editor.p5js.org/icm4.0/sketches/mpq_6qLVe) | [Random Diatonic Chords](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
+- p5 Demos, Sound Effects
+  - p5.Envelope (ADSR) [With Oscillator](https://editor.p5js.org/enickles/sketches/60ov_9Rv_) | [With Sample](https://editor.p5js.org/enickles/sketches/f2ROdNKXG) | ["Zoom Background"](https://editor.p5js.org/enickles/sketches/xKT9HfBDP)
+  - p5 Effects [p5.Delay](https://editor.p5js.org/enickles/sketches/9ZPgG_lr5) | [p5.Reverb](https://editor.p5js.org/enickles/sketches/O3BmSl6Zm) | [p5.Distortion](https://editor.p5js.org/enickles/sketches/KHcDAExYk) | [p5.Filter](https://editor.p5js.org/enickles/sketches/5uGLo3DSS)
+- p5 Demos, Timing and Patterns
+  - frameCount and Modulo [MIDI Sequencer](https://editor.p5js.org/enickles/sketches/Z3tuXo9uB) | [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy) | [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V) | [Shifting Syncopation Drum](https://editor.p5js.org/icm4.0/sketches/elIT5rHVV)
+  - p5.SoundLoop [Random Sample Sequencer](https://editor.p5js.org/enickles/sketches/FODaYyGa9) | [Polyrhythm Sequencer](https://editor.p5js.org/enickles/sketches/SPoE-xaBG)
+- p5 Demos, Other examples [Record and Loop](https://editor.p5js.org/cassie/sketches/sPljTnaPI) | [Granular Synthesis](https://editor.p5js.org/enickles/sketches/PoH3QwsI_) | [Geometry as Rhythm](https://editor.p5js.org/icm4.0/sketches/uryD8XmJD) ([related video](https://www.youtube.com/watch?v=MwKtgDNyGYk))
 
 ### 👉 Assignment
 
