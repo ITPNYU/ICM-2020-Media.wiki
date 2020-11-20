@@ -236,7 +236,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * [Complete this worksheet](https://docs.google.com/document/d/1dmhU9a_dhX4irOmLx759o58DQezbAzevIYwqeC-KULk/edit?usp=sharing) 
 * Everyone must do the worksheet, then you can choose between two options: 
 * Option 1: Create a sketch that manipulates text in some way. Visualize it. Generate it. Reorder it. The options are boundless! No matter what you do, be intentional about your text source and explain your rationale in your blog documentation. 
-* Option 2: Begin work on your final project. You can continue work on a previous project, or start something new. It does not need to involve text. You DO need to show significant project/code development in your documentation for week 6. 
+* Option 2: Begin work on your final project. You can continue work on a previous project, or start something new. It does not need to involve text. You DO need to show significant project/code development in your documentation that is due on week 6. 
 * Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your sketch. 
 * Add sketch, documentation and a question to [the homework form](https://forms.gle/hrDHHDMpoDFgUZZ27) the evening before class. 
 
