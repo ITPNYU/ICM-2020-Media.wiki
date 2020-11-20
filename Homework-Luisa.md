@@ -136,6 +136,16 @@ If you find yourself struggling, there are many forms of support at ITP:
    - [Text](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md)
    - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
    - [Regular Expression Builder](https://regexr.com/)
+   - Individual characters:
+     - [Shuffling characters](https://editor.p5js.org/luisa/sketches/J7rFp2VFF)
+     - [Letter counting](https://editor.p5js.org/luisa/sketches/IPuT3_oHW)
+     - [Wrap around canvas](https://editor.p5js.org/luisa/sketches/10lqj_G-f)
+   - Words: 
+     - [Nonsense word generator](https://editor.p5js.org/luisa/sketches/8Mq5hmA3L)
+     - [Cut up news article generator](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd)
+   - Libraries:
+     -  Tracery | [Tutorial by Dan Shiffman](https://shiffman.net/a2z/cfg/)
+     -  Rita.js | [Tutorial by Allison Parrish](https://creative-coding.decontextualize.com/intro-to-ritajs/)
 
 * READ AND WATCH:
    - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
