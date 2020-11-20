@@ -207,7 +207,9 @@ If you find yourself struggling, remember that you have many forms of support th
 ### Class Notes
 
 * [Google Slides](https://docs.google.com/presentation/d/1vifmKMMdcPvNX6-Ydsl96RafCMkWHXrjzU4op_NlYjA/edit?usp=sharing) | [Obama State of the Union Addresses](http://www.gutenberg.org/cache/epub/50950/pg50950.txt) | [RiTa Library](https://cdnjs.com/libraries/rita) 
-* Class Example 1 — 
+* Class Example 1 — [String Basics](https://editor.p5js.org/lisajamhoury/sketches/zNgNrcGt3)
+* Class Example 2 — [RiTa Obama Speech Concordances](https://editor.p5js.org/lisajamhoury/sketches/0d7BSirwv)
+* Class Example 3 — [RiTa Obama Visualized](https://editor.p5js.org/lisajamhoury/sketches/KekKv1KFt)
 
 ### Class References 
 
@@ -217,6 +219,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * [Gutenberg.org](https://www.gutenberg.org/) | Free to use texts here
 * [League of Moveable Type](https://www.theleagueofmoveabletype.com/) | Open source fonts
 * [Google Fonts](https://fonts.google.com/) | Free to use fonts here
+* Sorting concordance object: [Object.entries()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/entries) | [Array.sort()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) | [Stack overflow](https://stackoverflow.com/questions/4969121/in-javascript-is-there-an-easy-way-to-sort-key-value-pairs-by-the-value-and-re)
 * Markov Chains : [Coding Train](https://www.youtube.com/watch?v=v4kL0OHuxXs) | [Code example](https://editor.p5js.org/icm4.0/sketches/gqA1THrae)
 * Searching text: [match()](https://p5js.org/reference/#/p5/match) | [matchAll()](https://p5js.org/reference/#/p5/matchAll) | [RegExr](https://regexr.com/)
 
