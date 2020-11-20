@@ -217,7 +217,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * [Gutenberg.org](https://www.gutenberg.org/) | Free to use texts here
 * [League of Moveable Type](https://www.theleagueofmoveabletype.com/) | Open source fonts
 * [Google Fonts](https://fonts.google.com/) | Free to use fonts here
-* Markov Chains : Coding Train | Code example
+* Markov Chains : [Coding Train](https://www.youtube.com/watch?v=v4kL0OHuxXs) | [Code example](https://editor.p5js.org/icm4.0/sketches/gqA1THrae)
 * Searching text: [match()](https://p5js.org/reference/#/p5/match) | [matchAll()](https://p5js.org/reference/#/p5/matchAll) | [RegExr](https://regexr.com/)
 
 ### Final Project — Choose Your Own Adventure
