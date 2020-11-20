@@ -193,7 +193,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * Work in pairs. Create a new musical composition. Make it interactive! (Or Don't...) You can use oscillators, audio samples, the microphone, silence, videos, pictures, pixels!, colors, the mouse, your body, anything else that inspires you. The possibilities are endless!  
 * Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your sketch. 
 * Even though you're working in pairs, *everyone* must turn in a blog post. Copy and paste from your partner's blog is fine. 
-* Add sketch, documentation and a question to [the homework form](https://forms.gle/EcDu1cv6eu5GgxRF9) the evening before class. 
+* Add sketch, documentation and a question to [the homework form](https://forms.gle/hrDHHDMpoDFgUZZ27) the evening before class. 
 
 ### Read / Watch for Next Class 
 
@@ -206,7 +206,7 @@ If you find yourself struggling, remember that you have many forms of support th
 
 ### Class Notes
 
-* [Google Slides]() | [Obama State of the Union Addresses](http://www.gutenberg.org/cache/epub/50950/pg50950.txt) | [RiTa Library](https://cdnjs.com/libraries/rita) 
+* [Google Slides](https://docs.google.com/presentation/d/1vifmKMMdcPvNX6-Ydsl96RafCMkWHXrjzU4op_NlYjA/edit?usp=sharing) | [Obama State of the Union Addresses](http://www.gutenberg.org/cache/epub/50950/pg50950.txt) | [RiTa Library](https://cdnjs.com/libraries/rita) 
 * Class Example 1 — 
 
 ### Class References 
@@ -217,7 +217,8 @@ If you find yourself struggling, remember that you have many forms of support th
 * [Gutenberg.org](https://www.gutenberg.org/) | Free to use texts here
 * [League of Moveable Type](https://www.theleagueofmoveabletype.com/) | Open source fonts
 * [Google Fonts](https://fonts.google.com/) | Free to use fonts here
-* Other references from class are in the [Google Slides](https://docs.google.com/presentation/d/1Kkw4MZnGqJmrY6aJxuQUZOt5x8DhFJ1xharYtTIU_5A/edit?usp=sharing)
+* Markov Chains : Coding Train | Code example
+* Searching text: [match()](https://p5js.org/reference/#/p5/match) | [matchAll()](https://p5js.org/reference/#/p5/matchAll) | [RegExr](https://regexr.com/)
 
 ### Final Project — Choose Your Own Adventure
 
