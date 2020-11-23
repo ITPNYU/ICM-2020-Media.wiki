@@ -9,7 +9,7 @@ Welcome to ICM Section 7's Wiki Page!
 - [Week 9 Human | Computer Vision](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-9-human--computer-vision)
 - [Week 10 Sound Analysis and Visualization](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-10-sound-analysis-and-visualization)
 - [Week 11 Sound Synthesis](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-11-sound-synthesis)
-- [Week 12 Text | Data | Final Project Proposals](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-12-text--data--final-project-proposals
+- [Week 12 Text | Data | Final Project Proposals](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-12-text--data--final-project-proposals)
 
 
 ## ☆ Contacting Ellen
