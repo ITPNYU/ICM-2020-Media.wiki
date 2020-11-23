@@ -33,7 +33,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code), [Recording](Embed Link to Recording)
-   * Tiange H and Esther Z - [[Blog Post]](https://wp.nyu.edu/itptgh/2020/11/22/project2-sound/), [Sketch](https://editor.p5js.org/wwlr9/sketches/lTfzqZ0E7), [Recording](https://drive.google.com/drive/folders/1-mnx_eaG90RLUG9qUmbsyD08FVl4rkUp)
+   * Tiange H and Esther Z - [[Blog Post]](https://wp.nyu.edu/itptgh/2020/11/22/project2-sound/), [Sketch](https://editor.p5js.org/wwlr9/sketches/lTfzqZ0E7), [Recording](https://drive.google.com/file/d/1wgLP2adoTas5Uu5eQ6bYotZQHgQ46iLG/view?usp=sharing)
 
 
 ***
