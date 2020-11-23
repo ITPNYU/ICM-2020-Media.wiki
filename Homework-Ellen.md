@@ -227,3 +227,69 @@ For next week:
 
 - Allison Parrish's tutorial, [Text and Type](https://creative-coding.decontextualize.com/text-and-type/)
 - Review these examples and tutorials for [Text](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md) and [Data](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/06_data.md). We'll cover a couple topics, but you might want to go further with the material posted here. 
+
+## ☆ Week 12 Text | Data | Final Project Proposals
+
+Meeting Monday, November 23 @ 8:00PM - 10:30PM ET
+
+### 📚 Resources
+
+- [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
+- Text
+  - [Text Curriculum Resources](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md)
+  - Tutorials: Allison Parrish's [Text and Type](https://creative-coding.decontextualize.com/text-and-type/) | Carrie Wang's [Scrolling Text and Drawing the Text Array](https://carriesijiawang.com/3cc/)
+  - Code Examples: Alllison Parrish's [Interactive Type Examples](http://comptypo.decontextualize.com/public/interactive-demos.html) | Generative Design [P.3. Type Examples](http://www.generative-gestaltung.de/2/)
+  - Fonts: [Adding Google Web Fonts](https://github.com/processing/p5.js/wiki/Drawing-Text-Using-Web-Fonts) | [Uploading Custom Font Files](https://github.com/processing/p5.js/wiki/How-to-load-custom-fonts-to-p5.js-web-editor) | [Font Squirrel: Free Font Utopia](https://www.fontsquirrel.com/) | [The League of Movable Type](https://www.theleagueofmoveabletype.com/)
+  - p5 Demo Sketches
+    - Array vs String | Scattered Characters | Dancing Characters 
+    - Random Lines - Story Starters | Random Words - Tongue Twister 
+    - [Zoom Background Scrolling Text](https://editor.p5js.org/enickles/sketches/iVNqJrml_)
+  - Projects:
+    - [Type Dynamics by Lust](https://www.designboom.com/design/typedynamics-by-jurriaan-schroferlust-12-24-2013/) | [Text Rain by Romy Achituv & Camille Utterback](http://camilleutterback.com/projects/text-rain/) | [Legible City by Jeffrey Shaw and Dirk Groeneveld](https://www.jeffreyshawcompendium.com/portfolio/legible-city/) | [How to Make a Dadaist Poem](https://www.writing.upenn.edu/~afilreis/88v/tzara.html) | [The Oulipo Group’s Generative Word Games](https://hyperallergic.com/172995/the-oulipo-groups-generative-word-games/) | [Writing with the Machine with Robin Sloan](https://vimeo.com/232545219) | [Google Experiments AI + Writing Collection](https://experiments.withgoogle.com/collection/aiwriting)
+- Data & APIs
+  - [Data Curriculum Resources](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/06_data.md)
+  - [Working with JSON](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON) | [JSON Formatter Chrome Extension](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en) | [Formatting and Validating JSON](https://jsonformatter.curiousconcept.com/#)
+  - Tutorials: [Coding Train Intro to Data and APIs](https://www.youtube.com/watch?v=rJaXOFfwGVw&feature=youtu.be&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r) (includes working with Wordnik, NYTimes, Giphy, and Wikipedia APIs)
+  - Data Sources: [Static Corpora](https://github.com/dariusk/corpora/tree/master/data) | [Public APIs](https://github.com/public-apis/public-apis) | [Data is Plural](https://tinyletter.com/data-is-plural/archive) | You!
+  - p5 Demo Sketches
+    - JavaScript Object Literal vs JSON Data Format | JSON Data File Class v1 | JSON Data File Class v2
+    - Querying APIs Open Trivia Database | GIPHY with User Input
+  - Projects: [The Library of Missing Datasets by Mimi Onuoha](https://mimionuoha.com/the-library-of-missing-datasets) | [We Need Us by Julie Freeman](https://blog.ted.com/data-becomes-art-in-julie-freemans-we-need-us/) | [Listen to Wikipedia by Stephen LaPorte and Mahmoud Hashemi](http://listen.hatnote.com/) | [Dear Data by Giorgia Lupi and Stefanie Posavec ](http://giorgialupi.com/dear-data) | [Sleep Drawings by Laurie Frick](https://www.lauriefrick.com/sleepdrawings) | [Visual Essays by The Pudding](https://pudding.cool/) | [Parsons Students Design Data Visualizations with Met Open Access API](https://parsons.nyc/met-museum-2019/) [(about)](https://www.metmuseum.org/blogs/collection-insights/2020/met-api-parsons-data-visualization)  | [45 Ways to Communicate Two Quantities](https://en.rockcontent.com/blog/45-ways-to-communicate-two-quantities/)
+
+### 👉 Assignment
+- Create a working prototype of your final project to test next week. See some ideas on user testing below.
+  - If your project is screen-based, be prepared to share a live sketch and in full screen if possible. 
+  - If your project involves some type of physical interaction, here are some options: 
+    - Your participants tell you what you do as if they could experience it in person.
+    - Show a short video (~2 minutes).
+- Write a blog post documenting your project development progress. Note any breakthroughs, frustrations, questions, challenges, additional resources that you are using or need, and your user testing plan (details below). Submit the post the day before class using the homework form. If you are working in a group, each person needs to submit a post documenting their work. 
+
+### 🎨 Final Projects User Testing
+Observing how others interact with your project is an incredibly valuable part of the design process to understand what’s working (and not) in order to improve the experience. Sometimes unexpected user behaviors and interaction outcomes provide new insights for developing projects in entirely new directions. Your job isn’t to convince your testers that your project is a good one. Your job is to offer the best representation of your idea possible and leave yourself open to honest criticism of your work without the need to justify or defend it. Facilitating user testing sessions is a skill, and it takes practice! Here are some considerations for designing your sessions as well as a framework for providing feedback for others’ projects.
+
+For creators - designing for user testing:
+- It's up to you to design your user testing. It can mean something different for each project. For example, it might be more obvious what to do for a game versus a physical installation, performance, or sound piece. If you are not sure how to design your testing, contact me and we'll discuss!
+- Show rather than tell your idea as much as possible. The "rule" that we’ll try to adhere to is no explaining of the project until after the user has viewed/interacted. So if possible, no special instructions to testers before they start. 
+- But! if you project is meant for a specific context or audience, then state the minimal amount of information. E.g. Where ideally would this project be experienced and who is your audience/user base? (Everyone/anyone is not a user base.) 
+- Figure out what you want to get out of the feedback. Prepare some open-ended questions for your testers that focus on specific aspects of your project you’re unsure of or wanting to know more about. E.g. “What did you take away from this project?” versus “Do you get that my project is about XYZ?​“)
+- To help with this, clarify your own goals so that feedback can be interpreted in comparison to your intentions. Think about the following:
+  - What is the project about? If there's a story, what is it?
+  - What is the context in which it will be experienced? Where, how, and when?
+  - What is the duration of the experience?    
+  - Who is the user, participant, or audience, and what is the project asking them to do? 
+  - How does the type and manner of the interaction(s) contribute to the experience of the piece?
+  - What do you want you users to take away from the project?
+
+For testers - proving project feedback:
+- **Describe​** what you experience. What do you see, hear, smell, touch, taste? What formal elements do you observe (e.g. lines, shapes, color, pattern, scale, composition, rhythm, melody, tone, characters, plot, theme)?
+- **Analyze​** and try to form a relationships between what experience/observe. What do you understand about how aspects are related? What don't you understand? 
+- **Interpret​** why you experienced what you experienced. What do you feel? Be specific (despair or disappointment versus sad). What does this remind you of? What stands out to you? Do you have associations with the context that precede this particular work? Are the technology, context, and intention working together or at odds? Are there cultural factors that may lead to understanding/misunderstanding? Are there biases on the part of the maker or viewer that factor into the reception or interpretation of the work?
+- **Evaluate​** the experience. Is there an insight or a novel approach? In what ways does the project achieve its goals? In what way does it fall short? If the project falls short of its goals, are there other contexts in which this project can be impactful? What changes could be implemented to move the project forward in a constructive fashion?
+
+Here’s the idea for next week:
+- The testing will follow a round-robin format. For example, I might divide the class into two groups for two rounds of testing. For each round, half the students will be assigned to a dedicated breakout room, and the other half, the testers, will individually rotate to different rooms to try each project and provide feedback for ~5-7 min (TBD). I'll keep track of the time and broadcast when testers should rotate to the next room. Think of this as speed dating for user testing.
+- Possible Schedule (exact groups and timing TBD):
+  - Group A Presenters: TBD
+  - Break
+  - Group B Presenters: TBD
+  - Course Evaluations
