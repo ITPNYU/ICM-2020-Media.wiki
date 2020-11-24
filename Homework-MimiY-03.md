@@ -35,7 +35,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code), [Recording](Embed Link to Recording)
    * Tiange H and Esther Z - [[Blog Post]](https://wp.nyu.edu/itptgh/2020/11/22/project2-sound/), [Sketch](https://editor.p5js.org/wwlr9/sketches/lTfzqZ0E7), [Recording](https://youtu.be/VveibK0esXc)
 * Zack, Rebecca, Philip - [[Blog Post]](https://rebeccamelman1.wixsite.com/itpblog/post/icm-sound-composition-sound-baths-for-robots), [Sketch](https://editor.p5js.org/FlupC/sketches/eoTPHO8Qy), [Recording](https://drive.google.com/file/d/1V_ZRLQ3C2rz8v9DWvKHSK0RU37TJjA1t/view)
-* Charlin, Jung - [[Blog Post]](https://docs.google.com/document/d/1VRifMsdLA7ijC1ZhCx_Ih8AFKPLh7zVGsePQ4mAZWfI/edit), [Sketch](https://editor.p5js.org/jhuh3226/present/ckNwNCZCO), [Recording]()
+* Charlin, Jung - [[Blog Post]](https://docs.google.com/document/d/1VRifMsdLA7ijC1ZhCx_Ih8AFKPLh7zVGsePQ4mAZWfI/edit), [Sketch](https://editor.p5js.org/jhuh3226/present/ckNwNCZCO), [Recording](https://drive.google.com/file/d/1aAeNhIoUbxLyW60hkSveJM8uJRUVAASq/view?usp=sharing)
 * Shannon H, Michael Z - [Blog Post]( http://wp.nyu.edu/shannonhu/icm-sound-project/),[Recording](https://youtu.be/sEsPFaK6QGs),[Sketch](https://editor.p5js.org/MichaelZ/sketches/SbzYvelJZ)
 * Kyungah K, Keunjung B - [[Blog Post]](http://www.keunjungbae.com/2020/11/24/icm-week-11/), [Sketch](https://editor.p5js.org/kyungahkimitp/sketches/dNGF8LmYg), [[Recording](https://drive.google.com/file/d/1ruLv4bz0idFu-Ep7EpBuk39zVA1UQDZZ/view?usp=sharing)]
 * Jingyuan Li, Sihan Zhang - [Blog](https://www.jingyuan-lee.com/intro-to-comp-media), [Sketch](https://editor.p5js.org/Lea-0821/sketches/-dz8RtY0ck), [Recording](https://youtu.be/y4jq5jTfid8)
