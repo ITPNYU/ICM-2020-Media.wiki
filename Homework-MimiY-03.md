@@ -10,7 +10,7 @@
 
 * READ AND WATCH:
    - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
-      * How do we test understanding in humans?
+      * What does it mean to understanding something?
    - Watch [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
 
 * ADDITIONAL RESOURCES
