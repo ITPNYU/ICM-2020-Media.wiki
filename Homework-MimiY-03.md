@@ -40,7 +40,7 @@
 * Kyungah K, Keunjung B - [[Blog Post]](http://www.keunjungbae.com/2020/11/24/icm-week-11/), [Sketch](https://editor.p5js.org/kyungahkimitp/sketches/dNGF8LmYg), [[Recording](https://drive.google.com/file/d/1ruLv4bz0idFu-Ep7EpBuk39zVA1UQDZZ/view?usp=sharing)]
 * Jingyuan Li, Sihan Zhang - [Blog](https://www.jingyuan-lee.com/intro-to-comp-media), [Sketch](https://editor.p5js.org/Lea-0821/sketches/-dz8RtY0ck), [Recording](https://youtu.be/y4jq5jTfid8)
 * Nick P, Casta Z - [Blog](https://docs.google.com/document/d/1xUsJJ9lAwp5gv0GL9AaTuT7nOtrb_9yF1in6bOgE1S0/edit#), [Sketch](https://editor.p5js.org/CastaZ/sketches/ZlMfP9Eqp), [Recording](https://youtu.be/FbNmfGHqG4Q)
-* Stephanie & Rachel - [Blog](https://docs.google.com/document/d/1w95Vl_rBQRoHyV4sjbI5vf_s5RoP2mZ4gKY2NuN_yno/edit?usp=sharing),[Sketch](https://editor.p5js.org/stephaniechen55/sketches/cDthBBowp)
+* Stephanie & Rachel - [Blog](https://docs.google.com/document/d/1w95Vl_rBQRoHyV4sjbI5vf_s5RoP2mZ4gKY2NuN_yno/edit?usp=sharing),[Sketch](https://editor.p5js.org/stephaniechen55/sketches/cDthBBowp), [Recording](https://drive.google.com/file/d/1W_whHUpr9iamJnGXKTN3l_ZDsLLtFOkK/view?usp=sharing)
 
 ## Week 10
 * RESOURCES FROM CLASS:
