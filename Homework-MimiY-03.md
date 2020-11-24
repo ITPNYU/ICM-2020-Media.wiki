@@ -37,6 +37,7 @@
 * Zack, Rebecca, Philip - [[Blog Post]](https://rebeccamelman1.wixsite.com/itpblog/post/icm-sound-composition-sound-baths-for-robots), [Sketch](https://editor.p5js.org/FlupC/sketches/eoTPHO8Qy), [Recording](https://drive.google.com/file/d/1V_ZRLQ3C2rz8v9DWvKHSK0RU37TJjA1t/view)
 * Charlin, Jung - [[Blog Post]](https://docs.google.com/document/d/1VRifMsdLA7ijC1ZhCx_Ih8AFKPLh7zVGsePQ4mAZWfI/edit), [Sketch](https://editor.p5js.org/jhuh3226/present/8Oz3A7Czc), [Recording]()
 * Shannon H, Michael Z - [[Blog Post]]( http://wp.nyu.edu/shannonhu/icm-sound-project/)
+* Kyungah K, Keunjung B - 
 
 
 ***
