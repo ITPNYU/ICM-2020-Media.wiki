@@ -34,6 +34,8 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code), [Recording](Embed Link to Recording)
    * Anh & Entung -- [Recording](https://soundcloud.com/user-400073115/forest-rock-band), [EN TUNG's Blog Post](https://mini84928.wixsite.com/mysite/post/the-forest-rock-band-icm-w11) 
    * Lilo & Tinrey -- [Recording](https://soundcloud.com/liraz-lilo-primo/tl-sound-composition)
+   * Zhaozhi & Weiwei -- [Recording](https://youtu.be/W9NQv54gA2M) [Zhaozhi's Blog](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-10/)
+   
 ***
 
 ## Week 10
