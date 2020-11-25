@@ -37,7 +37,7 @@
    * Lilo & Tinrey -- [Recording](https://soundcloud.com/liraz-lilo-primo/tl-sound-composition), [Lilo's blog](https://lirazpprimo.wixsite.com/lilosblog/post/week-11-sound-composition)
    * Zhaozhi & Weiwei -- [Recording](https://youtu.be/W9NQv54gA2M),  [Zhaozhi's Blog](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-10/)
    * Jeeyoon, Todd & Eamon -- [Recording](https://youtu.be/tV3NCqOebkw), [Eamon's Blog](http://wp.nyu.edu/eamon_goodblog/2020/11/25/microtonal-clap-machine-icm-week-10/)
-   * Wasif & Jingyao - [Recording](), [Wasif's Blog](https://www.notion.so/wasifhyder/ICM-Sound-Chimpunk-Rapbox-d640ad03c5094bfba138c230863584e1)
+   * Wasif & Jingyao - [Recording](https://drive.google.com/file/d/1Ekvvr142wZSBfyFr2LlPygkuIelcZWQb/view?usp=sharing), [Wasif's Blog](https://www.notion.so/wasifhyder/ICM-Sound-Chimpunk-Rapbox-d640ad03c5094bfba138c230863584e1)
    * David & Morgan -- [David's Blog Post](https://wp.nyu.edu/davidaleyva/week-11/), [Sound Sketch](https://editor.p5js.org/princemorgan/sketches/0So3iKQ5i), [Recording](https://soundcloud.com/user374137986/icm-official-sound-assignment/s-afDQS6cop0w)
    
 ***
