@@ -13,6 +13,7 @@
       - [Mannish Boy by Muddy Waters](https://www.youtube.com/watch?v=bSfqNEvykv0&ab_channel=MUDDYWATERSVEVO)
       - [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk&ab_channel=PDXPercussionGroup)
       - [Les Percussions de Kouroussa](https://www.youtube.com/watch?v=BdBRuHuUhJo&ab_channel=LesPercussionsdeKouroussa)
+      - 
 
 * DO:
    - Work in pairs. Due next week. Create a 30-60s sound composition. No visuals. Just sound. Record your final output.
@@ -36,6 +37,7 @@
    * Lilo & Tinrey -- [Recording](https://soundcloud.com/liraz-lilo-primo/tl-sound-composition)
    * Zhaozhi & Weiwei -- [Recording](https://youtu.be/W9NQv54gA2M),  [Zhaozhi's Blog](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-10/)
    * Jeeyoon, Todd & Eamon -- [Recording](https://youtu.be/tV3NCqOebkw), [Eamon's Blog](http://wp.nyu.edu/eamon_goodblog/2020/11/25/microtonal-clap-machine-icm-week-10/)
+   * Wasif & Jingyao - [Recording](), [Wasif's Blog](https://www.notion.so/wasifhyder/ICM-Sound-Chimpunk-Rapbox-d640ad03c5094bfba138c230863584e1)
    
 ***
 
