@@ -33,6 +33,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code), [Recording](Embed Link to Recording)
    * Anh & Entung -- [Recording](https://soundcloud.com/user-400073115/forest-rock-band), [EN TUNG's Blog Post](https://mini84928.wixsite.com/mysite/post/the-forest-rock-band-icm-w11) 
+   * Lilo & Tinrey -- [Recording](https://soundcloud.com/liraz-lilo-primo/tl-sound-composition)
 ***
 
 ## Week 10
