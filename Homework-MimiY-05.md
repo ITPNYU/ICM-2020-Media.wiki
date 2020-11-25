@@ -35,6 +35,7 @@
    * Anh & Entung -- [Recording](https://soundcloud.com/user-400073115/forest-rock-band), [EN TUNG's Blog Post](https://mini84928.wixsite.com/mysite/post/the-forest-rock-band-icm-w11) 
    * Lilo & Tinrey -- [Recording](https://soundcloud.com/liraz-lilo-primo/tl-sound-composition)
    * Zhaozhi & Weiwei -- [Recording](https://youtu.be/W9NQv54gA2M),  [Zhaozhi's Blog](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-10/)
+   * Jeeyoon, Todd & Eamon -- [Recording](https://youtu.be/tV3NCqOebkw), [Eamon's Blog](http://wp.nyu.edu/eamon_goodblog/2020/11/25/microtonal-clap-machine-icm-week-10/)
    
 ***
 
