@@ -21,6 +21,7 @@ ICM-Media begins on week 8.
 - [Week 9 Pixels and Color](#-week-9-pixels-and-color)
 - [Week 10 Sound Analysis](#-week-10-sound-analysis)
 - [Week 11 Sound Synthesis](#-week-11-sound-synthesis)
+- [Week 12 Text](#-week-11-text)
 
 ---
 
@@ -490,3 +491,47 @@ If you prefer to read:
 ### 📺 Watch / Read - for next week
 
 - [Do readings from the syllabus](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md)
+
+---
+
+## ☆ Week 12 Text
+
+### 📚 Resources
+
+- [Week 12 Class Slides](https://docs.google.com/presentation/d/1kWTIere8ulX_u_38YUlFRvn1a6rZonTslgsRwfsCcHM/edit)
+
+- Text
+
+  - [Text Curriculum Resources](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md)
+
+  - Tutorials:
+
+    - Allison Parrish's [Text and Type](https://creative-coding.decontextualize.com/text-and-type/)
+    - Carrie Wang's [Scrolling Text and Drawing the Text Array](https://carriesijiawang.com/3cc/)
+
+  - Code Examples
+    - Alllison Parrish's [Interactive Type Examples](http://comptypo.decontextualize.com/public/interactive-demos.html)
+    - Generative Design [P.3. Type Examples](http://www.generative-gestaltung.de/2/)
+
+- Data & APIs
+
+  - [Data Curriculum Resources](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/06_data.md)
+
+[More Text and Data resources on Ellen's homework page](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-12-text--data--final-project-proposals)
+
+### 👉 Assignment
+
+- Begin your final project project, it is due in 2 weeks.
+  For next week, week 13, bring to class an initial sketch and description of your concept.
+  For the final week, week 14, you will present your completed sketch.
+
+- [Final Project requirements](https://github.com/ITPNYU/ICM-2020-Media).
+  “...You are expected to push your abilities to produce something that utilizes what you have learned in the class that is useful in some manner to yourself or the world. This will comprise 20% of your grade…”
+
+* Submit link to blog and sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
+
+### 📺 Watch / Read - for next week
+
+- [Do readings from the syllabus](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md)
+
+---
