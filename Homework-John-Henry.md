@@ -21,7 +21,7 @@ ICM-Media begins on week 8.
 - [Week 9 Pixels and Color](#-week-9-pixels-and-color)
 - [Week 10 Sound Analysis](#-week-10-sound-analysis)
 - [Week 11 Sound Synthesis](#-week-11-sound-synthesis)
-- [Week 12 Text](#-week-11-text)
+- [Week 12 Text](#-week-12-text)
 
 ---
 
