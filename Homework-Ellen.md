@@ -198,7 +198,7 @@ Meeting Monday, November 16 @ 8:00PM - 10:30PM ET
 - Prepare a proposal for your final project (details below). 
 
 ### 🎨 Final Projects
-Final projects are a creative idea inspired by the concepts in this class and an opportunity to push your abilities to produce something that utilizes what you have learned. As written on the syllabus, final projects comprise 20% of your grade. There is no requirement to use a particular aspect of programming. Focus on an idea that excites you and choose the best tools to help you realize it. 
+Final projects are a creative idea inspired by the concepts in this class and an opportunity to push your abilities to produce something that utilizes what you have learned. There is no requirement to use a particular aspect of programming. Focus on an idea that excites you and choose the best tools to help you realize it. 
 
 Considerations:
   - Final projects can expand on sketches you created earlier this semester or you can choose to explore a new idea.
@@ -283,7 +283,7 @@ For creators - designing for user testing:
 
 For testers - proving project feedback:
 - **Describe​** what you experience. What do you see, hear, smell, touch, taste? What formal elements do you observe (e.g. lines, shapes, color, pattern, scale, composition, rhythm, melody, tone, characters, plot, theme)?
-- **Analyze​** and try to form a relationships between what experience/observe. What do you understand about how aspects are related? What don't you understand? 
+- **Analyze​** and try to form relationships between what you experience/observe. What do you understand about how aspects are related? What don't you understand? 
 - **Interpret​** why you experienced what you experienced. What do you feel? Be specific (despair or disappointment versus sad). What does this remind you of? What stands out to you? Do you have associations with the context that precede this particular work? Are the technology, context, and intention working together or at odds? Are there cultural factors that may lead to understanding/misunderstanding? Are there biases on the part of the maker or viewer that factor into the reception or interpretation of the work?
 - **Evaluate​** the experience. Is there an insight or a novel approach? In what ways does the project achieve its goals? In what way does it fall short? If the project falls short of its goals, are there other contexts in which this project can be impactful? What changes could be implemented to move the project forward in a constructive fashion?
 
