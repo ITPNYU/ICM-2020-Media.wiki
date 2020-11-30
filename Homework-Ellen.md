@@ -10,6 +10,8 @@ Welcome to ICM Section 7's Wiki Page!
 - [Week 10 Sound Analysis and Visualization](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-10-sound-analysis-and-visualization)
 - [Week 11 Sound Synthesis](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-11-sound-synthesis)
 - [Week 12 Text | Data | Final Project Proposals](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-12-text--data--final-project-proposals)
+- [Week 13 Final Project User Testing]()
+- [Week 14 Final Project Presentations]()
 
 
 ## ☆ Contacting Ellen
@@ -294,3 +296,57 @@ Here’s the idea for next week:
   - Break
   - Group B Presenters: TBD
   - Course Evaluations
+
+## ☆ Week 13 Final Project User Testing
+
+Meeting Monday, November 30 @ 8:00PM - 10:30PM ET
+
+### 📚 Resources
+
+- [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
+- (Optional) Publish your project on [Glitch](https://glitch.com/) 
+  - [How do I add assets like audio, images or videos to my projects?](https://glitch.happyfox.com/kb/article/43-how-do-i-add-assets-like-audio-images-or-videos-to-my-projects/)
+  - [What are the technical restrictions for Glitch projects? (e.g. assets storage space)](https://glitch.happyfox.com/kb/article/17-what-are-the-technical-restrictions-for-glitch-projects/#)
+  - [Glitch Project Example](https://glitch.com/~example-coinbubbles)
+
+### 👉 Assignment
+
+- Complete the course evaluation (if you're not finished)
+  - [ICM Section 007 — Full Semester](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1208/26800/T_ITP/10)
+  - [ICM Section 007 — Second 7 Weeks](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1208/26799/T_ITP/10)
+- Your final projects! 👏 
+  - **Part 1:** Prepare a 5-minute presentation to demonstrate what your project does that emphasizes its computational aspects. Feel free to include any questions to direct feedback after your presentation.  
+    - If your project is interactive, be prepared to share a live sketch online. Aim to share a project running in full screen mode.
+    - If your project can only be demoed outside of class, please show a short video (~2 minutes) of the experience.
+  - **Part 2:** Post final project documentation in the form of a blog post, and submit it using the homework form. It's up to you to figure out how to best document your project. Here are some loose guidelines if you aren't sure what to include:
+    - Title and a brief written description
+    - Visual documentation such as a sketch running online, images, video, etc.
+    - References such as links to related projects, code samples, etc.
+    - Source code (please cite your sources in the code comments)
+    - What were some of the successes and challenges? What did you learn?
+    - How do you feel about WHY you want to use code in your work now compared with the beginning of the semester?
+    - If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!)
+    - Next steps to further develop the project
+    - If the project is a collaboration, describe your contribution to the project
+
+
+## 🎉 Week 14 Final Project Presentations
+
+Meeting Monday, December 7 @ 8:00PM - 10:30PM ET
+
+### Schedule (TBD randomly)
+
+1. Project 1
+2. Project 2
+3. Project 3
+4. Project 4
+5. Project 5
+6. Project 6
+
+Break
+
+7. Project 7
+8. Project 8
+9. Project 9
+10. Project 10
+11. Project 11 
