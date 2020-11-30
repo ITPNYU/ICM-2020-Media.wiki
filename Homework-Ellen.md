@@ -10,8 +10,8 @@ Welcome to ICM Section 7's Wiki Page!
 - [Week 10 Sound Analysis and Visualization](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-10-sound-analysis-and-visualization)
 - [Week 11 Sound Synthesis](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-11-sound-synthesis)
 - [Week 12 Text | Data | Final Project Proposals](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-12-text--data--final-project-proposals)
-- [Week 13 Final Project User Testing]()
-- [Week 14 Final Project Presentations]()
+- [Week 13 Final Project User Testing](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-13-final-project-user-testing)
+- [Week 14 Final Project Presentations](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen#-week-14-final-project-presentations)
 
 
 ## ☆ Contacting Ellen
