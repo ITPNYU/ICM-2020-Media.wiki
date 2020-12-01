@@ -1,8 +1,12 @@
 ## Week 13: FINAL PRESENTATION!
 * RESOURCES FROM CLASS:
    - [Data](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/06_data.md)
-* DO:
-   - Your final project! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. Remember it is still a 1-week assignment.
+   - [Markov Chain](https://editor.p5js.org/mimi/sketches/iMk26bcC2)
+   - [Turing Test](https://docs.google.com/document/d/1pE-rlcnH5d3DiDbpapp7MTf7Ic3RoYTkVc04Iz5J6JE/edit?usp=sharing)
+   - [Teachable Machine](https://editor.p5js.org/icm4.0/sketches/L_SiPZS5O)
+   - [Miro](https://miro.com/app/board/o9J_ldff9jc=/)
+* DO: [Q&A](https://github.com/ITPNYU/ICM-2020-Media/wiki/Mimi-Q&A-Final-Presentation)
+   - Your final presentation! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. Remember it is still a 1-week assignment.
    - Prepare a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects. 
       - How did "coding" this project make it different from doing it in software? 
       - You don't have to explain the whole thing. Pick one algorithm you wrote and deconstruct it for us.
