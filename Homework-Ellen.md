@@ -334,19 +334,19 @@ Meeting Monday, November 30 @ 8:00PM - 10:30PM ET
 
 Meeting Monday, December 7 @ 8:00PM - 10:30PM ET
 
-### Schedule (TBD randomly)
+### Schedule 
 
-1. Project 1
-2. Project 2
-3. Project 3
-4. Project 4
-5. Project 5
-6. Project 6
+1. Nancy
+2. Junoh & Bei
+3. Minjun & Zixun
+4. Jack
+5. Shaurya
+6. Alina & Jane
 
 Break
 
-7. Project 7
-8. Project 8
-9. Project 9
-10. Project 10
-11. Project 11 
+7. Chenyan & Zairan
+8. Rui & Eden
+9. Chloe & Sumi
+10. Ahmed
+11. Wendy 
