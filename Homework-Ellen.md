@@ -311,7 +311,7 @@ Meeting Monday, November 30 @ 8:00PM - 10:30PM ET
 
 ### 👉 Assignment
 
-- Complete the course evaluation (if you're not finished)
+- Complete the course evaluation
   - [ICM Section 007 — Full Semester](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1208/26800/T_ITP/10)
   - [ICM Section 007 — Second 7 Weeks](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1208/26799/T_ITP/10)
 - Your final projects! 👏 
