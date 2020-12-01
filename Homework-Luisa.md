@@ -7,6 +7,7 @@
   - [Week 10. Sound I](#Week-10-Sound-I)
   - [Week 11. Sound II](#Week-11-Sound-II)
   - [Week 12. Text](#Week-12-Text) 
+  - [Week 13. Data](#Week-13-Data)
 
 ## Guidelines
 
@@ -160,3 +161,14 @@ If you find yourself struggling, there are many forms of support at ITP:
    - [Complete this Worksheet](https://docs.google.com/document/d/1LDLv8LXQfkdoGyX1sLk9uMvosu5bmOPOKFJXpVyVMK0/edit)
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
 
+## Week 13: Data
+* RESOURCES FROM CLASS:
+   - [Data](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/06_data.md)
+* DO:
+   - Your final project! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. Remember it is still a 1-week assignment.
+   - Prepare a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects.
+      - If your project is interactive, please be prepared to have someone else in the class interact with it to demo.
+      - If your project can only be demo'd outside of class, please show a short video (~2 minutes) of the experience. 
+   - Post documentation in the form of a blog post. Ideally something visual, some written thoughts, and code. How do you feel about WHY you want to use code in your work now compared with the beginning of the semester? If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!). If it is a collaboration, please describe your contribution to the project.
+
+## Week 14: Final Presentatations!
