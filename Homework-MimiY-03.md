@@ -3,9 +3,11 @@
    - [Data](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/06_data.md)
 * DO:
    - Your final project! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. Remember it is still a 1-week assignment.
-   - Prepare a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects. You don't have to explain the whole thing. Pick one algorithm you wrote and deconstruct it for us.
+   - Prepare a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects. 
+      - How did "coding" this project make it different from doing it in software? 
+      - You don't have to explain the whole thing. Pick one algorithm you wrote and deconstruct it for us.
       - If your project is interactive, please be prepared to have someone else in the class interact with it to demo.
-      - If your project can only be demo'd outside of class, please show a short video (~2 minutes) of the experience. 
+      - If your project can only be demo'd outside of class, please show a short video (< 2 minutes) of the experience. 
    - Post documentation in the form of a blog post. Ideally something visual, some written thoughts, and code. How do you feel about WHY you want to use code in your work now compared with the beginning of the semester? If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!). If it is a collaboration, please describe your contribution to the project.
 
 #### Homework Links
