@@ -2,7 +2,7 @@
 * RESOURCES FROM CLASS:
    - [Data](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/06_data.md)
    - [Markov Chain](https://editor.p5js.org/mimi/sketches/iMk26bcC2)
-   - [Turing Test](https://docs.google.com/document/d/1pE-rlcnH5d3DiDbpapp7MTf7Ic3RoYTkVc04Iz5J6JE/edit?usp=sharing)
+   - [Turing Test](https://docs.google.com/document/d/1Fz5grxs-8qIDcmzwSXQmPDqiVJYbBTQHLPQyAFQml6c/edit?usp=sharing)
    - [Teachable Machine](https://editor.p5js.org/icm4.0/sketches/L_SiPZS5O)
    - [Miro](https://miro.com/app/board/o9J_ldff9jc=/)
 * DO: 
