@@ -532,6 +532,6 @@ If you prefer to read:
 
 ### 📺 Watch / Read - for next week
 
-- [Do readings from the syllabus](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md)
+- [Do readings from the syllabus](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/06_data.md)
 
 ---
