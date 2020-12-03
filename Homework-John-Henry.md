@@ -543,9 +543,9 @@ If you prefer to read:
 
 - Your final projects! 👏
 
-  - 1. Complete final project sketch.
+  - Complete final project sketch.
 
-  - 2. Write documentation in the form of a blog post. It's up to you to figure out how to best document your project. Here are some loose guidelines if you aren't sure what to include:
+  - Write documentation in the form of a blog post. It's up to you to figure out how to best document your project. Here are some loose guidelines if you aren't sure what to include:
 
     - Title and a brief written description
     - References such as links to related projects, code samples, etc.
@@ -556,8 +556,8 @@ If you prefer to read:
     - Next steps to further develop the project
     - If the project is a collaboration, describe your contribution to the project
 
-  - 3. Prepare a 5-minute presentation to demonstrate your project.
+  - Prepare a 5-minute presentation to demonstrate your project.
 
-  - 4. Submit link to blog and sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
+  - Submit link to blog and sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
 
 ## 🎉 Week 14 Final Project Presentations
