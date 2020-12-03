@@ -22,6 +22,7 @@ ICM-Media begins on week 8.
 - [Week 10 Sound Analysis](#-week-10-sound-analysis)
 - [Week 11 Sound Synthesis](#-week-11-sound-synthesis)
 - [Week 12 Text](#-week-12-text)
+- [Week 13 Final Project In Progress](#-week-13-final-project-in-progress)
 
 ---
 
@@ -535,3 +536,28 @@ If you prefer to read:
 - [Do readings from the syllabus](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/06_data.md)
 
 ---
+
+## ☆ Week 13 Final Project In Progress
+
+### 👉 Assignment
+
+- Your final projects! 👏
+
+  - 1. Complete final project sketch.
+
+  - 2. Write documentation in the form of a blog post. It's up to you to figure out how to best document your project. Here are some loose guidelines if you aren't sure what to include:
+
+    - Title and a brief written description
+    - References such as links to related projects, code samples, etc.
+    - Source code (please cite your sources in the code comments)
+    - What were some of the successes and challenges? What did you learn?
+    - How do you feel about WHY you want to use code in your work now compared with the beginning of the semester?
+    - If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!)
+    - Next steps to further develop the project
+    - If the project is a collaboration, describe your contribution to the project
+
+  - 3. Prepare a 5-minute presentation to demonstrate your project.
+
+  - 4. Submit link to blog and sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
+
+## 🎉 Week 14 Final Project Presentations
