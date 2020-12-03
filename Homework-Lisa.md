@@ -263,7 +263,6 @@ If you find yourself struggling, remember that you have many forms of support th
 ### Class References
 
 * [Data Resources](https://github.com/ITPNYU/ICM-2019-Media/wiki/Data-Sources)
-* [Public APIs](https://github.com/davemachado/public-api)
 * [Corpora](https://github.com/davemachado/public-api)
 * [Javascript template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
 * [Chrome JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en)
