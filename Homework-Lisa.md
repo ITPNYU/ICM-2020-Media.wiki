@@ -258,14 +258,19 @@ If you find yourself struggling, remember that you have many forms of support th
 ### Class Notes
 
 * [Google Slides](https://docs.google.com/presentation/d/1lXA9NgowTxBOVTuDlfDKdRr-SdPqWnZvT_4nWnQynQg/edit?usp=sharing)
-* Class Example 1 — []()
+* Class Example 1 — [Letters with randomSeed from Gracia's code](https://editor.p5js.org/lisajamhoury/sketches/K3p5yBQpq)
+* Class Example 2 - [JS Objects Review](https://editor.p5js.org/lisajamhoury/sketches/VriJ4Ltz-)
+* Class Example 3 - [Sandwich Guessing Game](https://editor.p5js.org/lisajamhoury/sketches/Y73trkPkm)
+* Class Example 4 - [Relaxing Giphy API Sketch](https://editor.p5js.org/lisajamhoury/sketches/mQ-vy30KG)
 
 ### Class References
 
-* [Data Resources](https://github.com/ITPNYU/ICM-2019-Media/wiki/Data-Sources)
+* [Data Sources](https://github.com/ITPNYU/ICM-2019-Media/wiki/Data-Sources)
 * [Corpora](https://github.com/dariusk/corpora)
 * [Javascript template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
 * [Chrome JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en)
+* [setInterval](https://www.w3schools.com/jsref/met_win_setinterval.asp)
+* [Loops and intervals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
 
 ### Assignments 
 * [Complete this worksheet](https://docs.google.com/document/d/1ZP1rY-Ci-xVnATUnX8cGxdhlRuj9Yr-VP2zz2GK-hiU/edit?usp=sharing) 
