@@ -259,9 +259,9 @@ If you find yourself struggling, remember that you have many forms of support th
 
 * [Google Slides](https://docs.google.com/presentation/d/1lXA9NgowTxBOVTuDlfDKdRr-SdPqWnZvT_4nWnQynQg/edit?usp=sharing)
 * Class Example 1 — [Letters with randomSeed from Gracia's code](https://editor.p5js.org/lisajamhoury/sketches/K3p5yBQpq)
-* Class Example 2 - [JS Objects Review](https://editor.p5js.org/lisajamhoury/sketches/VriJ4Ltz-)
-* Class Example 3 - [Sandwich Guessing Game](https://editor.p5js.org/lisajamhoury/sketches/Y73trkPkm)
-* Class Example 4 - [Relaxing Giphy API Sketch](https://editor.p5js.org/lisajamhoury/sketches/mQ-vy30KG)
+* Class Example 2 — [JS Objects Review](https://editor.p5js.org/lisajamhoury/sketches/VriJ4Ltz-)
+* Class Example 3 — [Sandwich Guessing Game](https://editor.p5js.org/lisajamhoury/sketches/Y73trkPkm)
+* Class Example 4 — [Relaxing Giphy API Sketch](https://editor.p5js.org/lisajamhoury/sketches/mQ-vy30KG)
 
 ### Class References
 
