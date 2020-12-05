@@ -350,3 +350,7 @@ Break
 9. Chloe & Sumi
 10. Ahmed
 11. Wendy 
+
+Course evaluations
+  - [ICM Section 007 — Full Semester](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1208/26800/T_ITP/10)
+  - [ICM Section 007 — Second 7 Weeks](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1208/26799/T_ITP/10)
