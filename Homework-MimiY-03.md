@@ -23,6 +23,7 @@
    * Esther Zhang -- [Final Blog](https://wp.nyu.edu/estherblog/icm-final-project-time-time-time/), [You made it!](https://editor.p5js.org/Estheeeer/sketches/2IjbJcEjH), [Fullscreen](https://editor.p5js.org/Estheeeer/full/2IjbJcEjH)
    * Kyungah Kim -- [week 14](https://www.kyungahkimitp.com/intro-to-comp-media/week-14), [Sign Language Translator](https://editor.p5js.org/kyungahkimitp/sketches/5lkLE1LcK), [Fullscreen](https://vimeo.com/488400976)
    * Marcel Wang -- [Blog](https://www.marcelwang.site/icm-final-project/), [Code](https://glitch.com/edit/#!/final-mediarecor),[Fullscreen](https://yw4867.itp.io/)
+   * Keunjung Bae --
 ***
 
 ## Week 12
