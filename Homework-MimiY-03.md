@@ -28,6 +28,8 @@
    * Stephanie Chen -- [Blog Post](https://stephaniechenitp.com/2020/12/08/icm-week13/), [Christmas Holidays](https://editor.p5js.org/stephaniechen55/sketches/1111BnP2w), [Fullscreen](https://drive.google.com/file/d/1GKmF0pozY6WCHSJ69NlSeqyo_UfHIETG/view?usp=sharing)
    * Jingyuan Li -- [Blog post](https://www.jingyuan-lee.com/icm-example), [DEEP DREAM](https://editor.p5js.org/Lea-0821/sketches/n_EVbM6Ty), [Full screen](https://youtu.be/l8WtFeFsc1I)
    * Rachel -- [Code](https://editor.p5js.org/rachelwanggr/sketches/ZVoQdtOH4), [Blog post](http://wp.nyu.edu/tischschoolofthearts-rachelyiranitpblog/2020/12/08/icm-final-project/)
+  * Sihan -- [Blog Ppst](https://sihanzhang.wixsite.com/myspace/icm),[Sketch](https://editor.p5js.org/SihanZhang/sketches/C2teOllu-),[Video](https://youtu.be/UBe2BKEdPSM)
+
 
 ***
 
