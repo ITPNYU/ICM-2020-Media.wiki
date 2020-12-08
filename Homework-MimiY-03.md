@@ -19,6 +19,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
    * Philip Cadoux and Rebecca Melman -- [New York I Love You](https://rebeccamelman1.wixsite.com/itpblog/post/icm-final-new-york-i-love-you), [Sketch](https://editor.p5js.org/FlupC/sketches/IGasON5Ed)
    * Zack Kampf -- [Final Project](https://www.kampfz.com/icm/2020/12/8/final-project), [PComp/ICM Final](https://editor.p5js.org/zsk236/sketches/jjJb0fsJ7), [Fullscreen](https://editor.p5js.org/zsk236/sketches/jjJb0fsJ7)
+   * Shannon Hu -- [Final Blog](http://wp.nyu.edu/shannonhu/icm-final-blog/), [Season's Greetings](https://editor.p5js.org/shannonhu96/sketches/HVgj8f42r), [Fullscreen](https://editor.p5js.org/shannonhu96/full/HVgj8f42r)
 
 ***
 
