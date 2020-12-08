@@ -24,6 +24,7 @@
    * Kyungah Kim -- [week 14](https://www.kyungahkimitp.com/intro-to-comp-media/week-14), [Sign Language Translator](https://editor.p5js.org/kyungahkimitp/sketches/5lkLE1LcK), [Fullscreen](https://vimeo.com/488400976)
    * Marcel Wang -- [Blog](https://www.marcelwang.site/icm-final-project/), [Code](https://glitch.com/edit/#!/final-mediarecor),[Fullscreen](https://yw4867.itp.io/)
    * Keunjung Bae -- [final blog](http://www.keunjungbae.com/2020/12/08/icm-week-14/) [sketch](https://editor.p5js.org/kjbae0101/sketches/1tW6w2FP6)
+   * Tiange Hou -- [Final Blog](https://wp.nyu.edu/itptgh/2020/12/07/final/)[Sketch](https://editor.p5js.org/wwlr9/sketches/tOu1Fl3Tf)[Full Screen](https://vimeo.com/488284023)
 
 ***
 
