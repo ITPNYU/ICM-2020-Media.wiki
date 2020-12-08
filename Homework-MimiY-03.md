@@ -22,7 +22,7 @@
    * Shannon Hu -- [Final Blog](http://wp.nyu.edu/shannonhu/icm-final-blog/), [Season's Greetings](https://editor.p5js.org/shannonhu96/sketches/HVgj8f42r), [Fullscreen](https://editor.p5js.org/shannonhu96/full/HVgj8f42r)
    * Esther Zhang -- [Final Blog](https://wp.nyu.edu/estherblog/icm-final-project-time-time-time/), [You made it!](https://editor.p5js.org/Estheeeer/sketches/2IjbJcEjH), [Fullscreen](https://editor.p5js.org/Estheeeer/full/2IjbJcEjH)
    * Kyungah Kim -- [week 14](https://www.kyungahkimitp.com/intro-to-comp-media/week-14), [Sign Language Translator](https://editor.p5js.org/kyungahkimitp/sketches/5lkLE1LcK), [Fullscreen](https://vimeo.com/488400976)
-   * Marcel Wang -- [Blog](https://www.marcelwang.site/icm-final-project/), [Fullscreen](https://yw4867.itp.io/)
+   * Marcel Wang -- [Blog](https://www.marcelwang.site/icm-final-project/), [Code]()[Fullscreen](https://yw4867.itp.io/)
 ***
 
 ## Week 12
