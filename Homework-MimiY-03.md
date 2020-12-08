@@ -21,6 +21,7 @@
    * Zack Kampf -- [Final Project](https://www.kampfz.com/icm/2020/12/8/final-project), [PComp/ICM Final](https://editor.p5js.org/zsk236/sketches/jjJb0fsJ7), [Fullscreen](https://editor.p5js.org/zsk236/sketches/jjJb0fsJ7)
    * Shannon Hu -- [Final Blog](http://wp.nyu.edu/shannonhu/icm-final-blog/), [Season's Greetings](https://editor.p5js.org/shannonhu96/sketches/HVgj8f42r), [Fullscreen](https://editor.p5js.org/shannonhu96/full/HVgj8f42r)
    * Esther Zhang -- [Final Blog](https://wp.nyu.edu/estherblog/icm-final-project-time-time-time/), [You made it!](https://editor.p5js.org/Estheeeer/sketches/2IjbJcEjH), [Fullscreen](https://editor.p5js.org/Estheeeer/full/2IjbJcEjH)
+   * Kyungah Kim -- [week 14](https://www.kyungahkimitp.com/intro-to-comp-media/week-14), [Sign Language Translator](https://editor.p5js.org/kyungahkimitp/sketches/5lkLE1LcK), [Fullscreen](https://vimeo.com/488400976)
 ***
 
 ## Week 12
