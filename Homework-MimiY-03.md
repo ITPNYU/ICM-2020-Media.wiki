@@ -26,6 +26,7 @@
    * Keunjung Bae -- [final blog](http://www.keunjungbae.com/2020/12/08/icm-week-14/) [sketch](https://editor.p5js.org/kjbae0101/sketches/1tW6w2FP6)
    * Tiange Hou -- [Final Blog](https://wp.nyu.edu/itptgh/2020/12/07/final/), [Sketch](https://editor.p5js.org/wwlr9/sketches/tOu1Fl3Tf), [Full Screen](https://vimeo.com/488284023)
    * Stephanie Chen -- [Blog Post](https://stephaniechenitp.com/2020/12/08/icm-week13/), [Christmas Holidays](https://editor.p5js.org/stephaniechen55/sketches/1111BnP2w)
+   * Jingyuan Li -- [Blog post](https://www.jingyuan-lee.com/icm-example), [DEEP DREAM](https://editor.p5js.org/Lea-0821/sketches/n_EVbM6Ty), [Full screen](https://youtu.be/l8WtFeFsc1I)
 
 ***
 
