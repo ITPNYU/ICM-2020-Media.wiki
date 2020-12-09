@@ -17,6 +17,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
+   * Weiwei [sketch](https://editor.p5js.org/wz2044/sketches/Ue4fo-yFp), [blog](https://wp.nyu.edu/tischschoolofthearts-weiweizzz/icm-week-13/)
 
 ***
 
