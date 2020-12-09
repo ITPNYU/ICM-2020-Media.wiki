@@ -26,6 +26,7 @@
    * David -- [David's Blog Post](https://wp.nyu.edu/davidaleyva/week-13/), [Final Project](https://editor.p5js.org/David9297/sketches/G1gWgJjdm), [Recording](https://youtu.be/OTCynH8kiE0)
    * Todd--[Blog](https://wp.nyu.edu/itptodd/icm-final-project/)
    * Daniel Rautenbach -- [Blog](https://www.notion.so/danielrautenbach/Procedural-Generation-Noise-Functions-fe2d9965a6f24da4966887d37ef83d6a) | [Sketch](https://editor.p5js.org/darnyill/sketches/oVBOHuBp7)
+   * Tinrey --[Blog](https://www.notion.so/Final-Project-c563736112ef4a2aa01eb634fafc585e) [Sketch](https://editor.p5js.org/tinreywang/sketches/MpaQomuQ8), [FullScreen] (https://editor.p5js.org/tinreywang/full/MpaQomuQ8)
 
 
 ***
