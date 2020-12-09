@@ -23,6 +23,7 @@
    * Zhaozhi  [Blog](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-11/)
    * Wasif [Blog](https://www.notion.so/wasifhyder/Final-Project-Synthesia-Clone-Code-Refactoring-Cleanup-293f9a3c3cc94a9ba83d676d95bb4420)
    * Lilo [Blog](https://lirazpprimo.wixsite.com/lilosblog/post/our-hearing-capability)[Sketch](https://editor.p5js.org/Llio2493/sketches/agUsRba1Y)
+   * David -- [David's Blog Post](https://wp.nyu.edu/davidaleyva/week-13/), [Final Project](https://editor.p5js.org/David9297/sketches/G1gWgJjdm), [Recording](https://youtu.be/OTCynH8kiE0)
 
 ***
 
