@@ -25,6 +25,7 @@
    * Lilo [Blog](https://lirazpprimo.wixsite.com/lilosblog/post/our-hearing-capability)[Sketch](https://editor.p5js.org/Llio2493/sketches/agUsRba1Y)
    * David -- [David's Blog Post](https://wp.nyu.edu/davidaleyva/week-13/), [Final Project](https://editor.p5js.org/David9297/sketches/G1gWgJjdm), [Recording](https://youtu.be/OTCynH8kiE0)
    * Todd--[Blog](https://wp.nyu.edu/itptodd/icm-final-project/)
+   * Daniel Rautenbach -- [Blog](https://www.notion.so/danielrautenbach/Procedural-Generation-Noise-Functions-fe2d9965a6f24da4966887d37ef83d6a) | [Sketch](https://editor.p5js.org/darnyill/sketches/oVBOHuBp7)
 
 
 ***
