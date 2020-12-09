@@ -21,6 +21,7 @@
    * LIU EN TUNG [sketch](https://editor.p5js.org/ENTUNG/sketches/_tQoKCPh2), [blog](https://mini84928.wixsite.com/mysite/post/the-code-of-the-trace-icm-w14), [Video Demo](https://www.youtube.com/watch?v=au6gMcVuqaA&feature=youtu.be)
    * Eamon [sketch](https://editor.p5js.org/EamonGoodman/sketches/lq5hEbzdM)
    * Zhaozhi  [Blog](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-11/)
+   * Wasif [Blog](https://www.notion.so/wasifhyder/Final-Project-Synthesia-Clone-Code-Refactoring-Cleanup-293f9a3c3cc94a9ba83d676d95bb4420)
 ***
 
 ## Week 12
