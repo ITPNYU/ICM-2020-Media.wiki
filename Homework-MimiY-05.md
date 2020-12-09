@@ -19,7 +19,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
    * Weiwei [sketch](https://editor.p5js.org/wz2044/sketches/Ue4fo-yFp), [blog](https://wp.nyu.edu/tischschoolofthearts-weiweizzz/icm-week-13/)
    * LIU EN TUNG [sketch](https://editor.p5js.org/ENTUNG/sketches/_tQoKCPh2), [blog](https://mini84928.wixsite.com/mysite/post/the-code-of-the-trace-icm-w14), [Video Demo](https://www.youtube.com/watch?v=au6gMcVuqaA&feature=youtu.be)
-   * Eamon [sketch](https://editor.p5js.org/EamonGoodman/sketches/lq5hEbzdM)
+   * Eamon [sketch](https://editor.p5js.org/EamonGoodman/sketches/lq5hEbzdM), [blog post](https://wp.nyu.edu/eamon_goodblog/2020/12/09/ai-pitch-detection-web-midi-ableton-live-icm-final/)
    * Zhaozhi  [Blog](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-11/)
    * Wasif [Blog](https://www.notion.so/wasifhyder/Final-Project-Synthesia-Clone-Code-Refactoring-Cleanup-293f9a3c3cc94a9ba83d676d95bb4420)
    * Lilo [Blog](https://lirazpprimo.wixsite.com/lilosblog/post/our-hearing-capability)[Sketch](https://editor.p5js.org/Llio2493/sketches/agUsRba1Y)
